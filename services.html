@@ -1,0 +1,1813 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<style>img,svg,video{max-width:100%;height:auto;display:block}</style>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Channel Development Services | DealerGTM</title>
+  <meta name="description" content="DealerGTM offers seven connected channel development services — from Distributor Identification and Territory Mapping to Partner Due Diligence and Performance Management — helping manufacturers build and scale dealer and distributor networks globally.">
+  <meta property="og:title" content="Channel Development Services | DealerGTM">
+  <meta property="og:description" content="Seven specialist services covering the full channel lifecycle for B2B manufacturers and industrial companies.">
+  <meta property="og:type" content="website">
+  <!-- DEPLOY STEP: set og:url and og:image to absolute live URL -->
+  <meta property="og:url" content="">
+  <meta property="og:image" content="">
+  <meta name="theme-color" content="#ffffff">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    /* ─── TOKENS ─────────────────────────────────────────────── */
+    :root {
+      --brand-bg: #ffffff;
+      --brand-fg: #111111;
+      --brand-accent: #cd3e2d;
+      --brand-accent-2: #942d20;
+      --font-display: 'Space Grotesk', system-ui, sans-serif;
+      --font-body: 'Inter', system-ui, sans-serif;
+
+      --canvas: #f7f6f4;
+      --panel: #ffffff;
+      --panel-alt: #f0eeeb;
+      --border: #e2e0dc;
+      --text-primary: #111111;
+      --text-secondary: #555450;
+      --text-tertiary: #888580;
+
+      --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+      --ease-in-out: cubic-bezier(0.45, 0, 0.15, 1);
+
+      --section-pad: clamp(4rem, 8vw, 7rem);
+      --container: 1180px;
+      --gap: clamp(1.5rem, 3vw, 2.5rem);
+    }
+
+    /* ─── RESET ──────────────────────────────────────────────── */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; overflow-x: clip; }
+    body {
+      overflow-x: clip;
+      background: var(--brand-bg);
+      color: var(--text-primary);
+      font-family: var(--font-body);
+      font-size: 1rem;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    img, svg, video { max-width: 100%; height: auto; display: block; }
+    a { color: inherit; text-decoration: none; }
+    ul, ol { list-style: none; }
+
+    /* ─── SKIP LINK ──────────────────────────────────────────── */
+    .skip-link {
+      position: absolute; top: -100px; left: 1rem; z-index: 9999;
+      background: var(--brand-accent); color: #fff;
+      padding: 0.5rem 1rem; border-radius: 4px; font-size: 0.875rem;
+      transition: top 0.2s;
+    }
+    .skip-link:focus { top: 1rem; }
+
+    /* ─── CONTAINER ──────────────────────────────────────────── */
+    .container {
+      width: 100%;
+      max-width: var(--container);
+      margin-inline: auto;
+      padding-inline: clamp(1.25rem, 4vw, 2.5rem);
+    }
+
+    /* ─── TYPOGRAPHY ─────────────────────────────────────────── */
+    h1, h2, h3, h4 {
+      font-family: var(--font-display);
+      font-weight: 700;
+      line-height: 1.15;
+      color: var(--text-primary);
+    }
+    h1 { font-size: clamp(2.2rem, 4.5vw, 3.4rem); }
+    h2 { font-size: clamp(1.75rem, 3vw, 2.5rem); }
+    h3 { font-size: clamp(1.2rem, 2vw, 1.5rem); font-weight: 600; }
+    h4 { font-size: 1rem; font-weight: 600; }
+    p { max-width: 68ch; color: var(--text-secondary); line-height: 1.75; }
+    .lead { font-size: clamp(1rem, 1.5vw, 1.15rem); max-width: 60ch; }
+
+    /* ─── BUTTONS ────────────────────────────────────────────── */
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center;
+      gap: 0.5rem;
+      font-family: var(--font-body); font-weight: 600; font-size: 0.9375rem;
+      padding: 0.8rem 1.75rem;
+      border-radius: 4px;
+      border: 2px solid transparent;
+      cursor: pointer;
+      transition: background 0.2s var(--ease-out), border-color 0.2s var(--ease-out), color 0.2s var(--ease-out), transform 0.15s var(--ease-out);
+      text-shadow: none;
+      text-decoration: none;
+      min-height: 44px;
+    }
+    @media (pointer: coarse) { .btn { min-height: 48px; } }
+    .btn-primary {
+      background: var(--brand-accent);
+      color: #fff;
+      border-color: var(--brand-accent);
+    }
+    .btn-primary:hover, .btn-primary:focus-visible {
+      background: var(--brand-accent-2);
+      border-color: var(--brand-accent-2);
+      transform: translateY(-1px);
+    }
+    .btn-outline {
+      background: transparent;
+      color: var(--brand-accent);
+      border-color: var(--brand-accent);
+    }
+    .btn-outline:hover, .btn-outline:focus-visible {
+      background: var(--brand-accent);
+      color: #fff;
+      transform: translateY(-1px);
+    }
+    .btn:focus-visible { outline: 3px solid var(--brand-accent); outline-offset: 3px; }
+
+    /* ─── KICKER ─────────────────────────────────────────────── */
+    .kicker {
+      display: inline-block;
+      font-family: var(--font-body);
+      font-size: 0.75rem;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--brand-accent);
+      margin-bottom: 1rem;
+    }
+
+    /* ─── SECTION INTRO ──────────────────────────────────────── */
+    .section-intro { margin-bottom: clamp(2.5rem, 5vw, 4rem); }
+    .section-intro p { margin-top: 1rem; }
+
+    /* ─── DIVIDER ────────────────────────────────────────────── */
+    .section-rule {
+      width: 48px; height: 3px;
+      background: var(--brand-accent);
+      border: none;
+      margin: 1.25rem 0 0;
+      border-radius: 2px;
+    }
+
+    /* ─── ENTRANCE ANIMATION ─────────────────────────────────── */
+    .reveal {
+      opacity: 0;
+      transform: translateY(28px);
+      transition: opacity 0.65s var(--ease-out), transform 0.65s var(--ease-out);
+    }
+    .reveal.in {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    .reveal-delay-1 { transition-delay: 0.08s; }
+    .reveal-delay-2 { transition-delay: 0.16s; }
+    .reveal-delay-3 { transition-delay: 0.24s; }
+    .reveal-delay-4 { transition-delay: 0.32s; }
+    .reveal-delay-5 { transition-delay: 0.4s; }
+    .reveal-delay-6 { transition-delay: 0.48s; }
+    .reveal.in.reveal-delay-1,
+    .reveal.in.reveal-delay-2,
+    .reveal.in.reveal-delay-3,
+    .reveal.in.reveal-delay-4,
+    .reveal.in.reveal-delay-5,
+    .reveal.in.reveal-delay-6 { transition-delay: 0s; } /* retire stagger on hover interactions */
+
+    /* Override: keep stagger active for structured lists, not card hovers */
+    .lifecycle-grid .lifecycle-card.reveal.in,
+    .service-features .feature-item.reveal.in,
+    .section-intro .reveal.in {
+      transition-delay: inherit;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .reveal {
+        opacity: 1; transform: none;
+        transition: none;
+      }
+      *, *::before, *::after { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; }
+    }
+
+    /* ─── HERO ───────────────────────────────────────────────── */
+    .page-hero {
+      position: relative;
+      min-height: 88vh;
+      display: flex;
+      align-items: center;
+      background: var(--canvas);
+      padding-top: clamp(6rem, 12vw, 9rem);
+      padding-bottom: clamp(4rem, 8vw, 6rem);
+      overflow: hidden;
+    }
+    .page-hero-bg {
+      position: absolute; inset: 0;
+      background-image: url('assets/hero-services.jpg');
+      background-size: cover;
+      background-position: center 40%;
+      z-index: 0;
+    }
+    .page-hero-scrim {
+      position: absolute; inset: 0;
+      background: linear-gradient(
+        105deg,
+        rgba(8, 8, 12, 0.78) 0%,
+        rgba(8, 8, 12, 0.55) 55%,
+        rgba(8, 8, 12, 0.25) 100%
+      );
+      z-index: 1;
+    }
+    .page-hero-content {
+      position: relative; z-index: 2;
+      width: 100%;
+    }
+    .page-hero-inner {
+      max-width: 720px;
+    }
+    .page-hero .kicker { color: #e87a6e; }
+    .page-hero h1 { color: #fff; }
+    .page-hero h1 .accent-word { color: var(--brand-accent); }
+    .page-hero p.lead {
+      color: rgba(255,255,255,0.82);
+      margin-top: 1.25rem;
+      max-width: 60ch;
+    }
+    .page-hero-actions {
+      margin-top: 2.25rem;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      align-items: center;
+    }
+    .hero-scroll-cue {
+      position: absolute;
+      bottom: 2.5rem;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 2;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 0.4rem;
+    }
+    .hero-scroll-cue span {
+      font-size: 0.7rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: rgba(255,255,255,0.45);
+      font-family: var(--font-body);
+    }
+    .scroll-line {
+      width: 1px;
+      height: 40px;
+      background: linear-gradient(to bottom, rgba(255,255,255,0.5), transparent);
+      animation: scrollDrop 1.8s var(--ease-in-out) infinite;
+    }
+    @keyframes scrollDrop {
+      0% { transform: scaleY(0); transform-origin: top; opacity: 1; }
+      50% { transform: scaleY(1); transform-origin: top; opacity: 1; }
+      51% { transform: scaleY(1); transform-origin: bottom; opacity: 1; }
+      100% { transform: scaleY(0); transform-origin: bottom; opacity: 0; }
+    }
+    @media (prefers-reduced-motion: reduce) { .scroll-line { animation: none; opacity: 0.4; } }
+
+    /* ─── MARQUEE ────────────────────────────────────────────── */
+    .marquee-band {
+      background: var(--brand-fg);
+      color: #fff;
+      padding: 0.9rem 0;
+      overflow: hidden;
+    }
+    .marquee-track {
+      display: flex;
+      gap: 0;
+      width: max-content;
+      animation: marqueeScroll 32s linear infinite;
+    }
+    @keyframes marqueeScroll {
+      from { transform: translateX(0); }
+      to { transform: translateX(-50%); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .marquee-track { animation: none; }
+    }
+    .marquee-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.75rem;
+      padding-inline: 2.5rem;
+      font-size: 0.8125rem;
+      font-weight: 500;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      white-space: nowrap;
+      color: rgba(255,255,255,0.75);
+    }
+    .marquee-dot {
+      width: 5px; height: 5px;
+      border-radius: 50%;
+      background: var(--brand-accent);
+      flex-shrink: 0;
+    }
+
+    /* ─── LIFECYCLE SECTION ──────────────────────────────────── */
+    #services-lifecycle-diagram {
+      background: var(--canvas);
+      padding: var(--section-pad) 0;
+    }
+    .lifecycle-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+      gap: var(--gap);
+      margin-top: 3rem;
+    }
+    .lifecycle-card {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 1.75rem 1.75rem 2rem;
+      position: relative;
+      transition: border-color 0.2s var(--ease-out), box-shadow 0.2s var(--ease-out), transform 0.2s var(--ease-out);
+    }
+    .lifecycle-card:hover {
+      border-color: var(--brand-accent);
+      box-shadow: 0 4px 24px rgba(205, 62, 45, 0.08);
+      transform: translateY(-2px);
+    }
+    .lifecycle-stage-num {
+      font-family: var(--font-display);
+      font-size: 2.5rem;
+      font-weight: 700;
+      color: var(--border);
+      line-height: 1;
+      margin-bottom: 1rem;
+      transition: color 0.2s var(--ease-out);
+    }
+    .lifecycle-card:hover .lifecycle-stage-num { color: rgba(205, 62, 45, 0.18); }
+    .lifecycle-card h3 { margin-bottom: 0.65rem; }
+    .lifecycle-card p {
+      font-size: 0.9375rem;
+      color: var(--text-secondary);
+      max-width: none;
+    }
+    .lifecycle-service-tag {
+      display: inline-block;
+      margin-top: 1.1rem;
+      font-size: 0.75rem;
+      font-weight: 600;
+      letter-spacing: 0.05em;
+      color: var(--brand-accent);
+      background: rgba(205, 62, 45, 0.07);
+      padding: 0.3rem 0.65rem;
+      border-radius: 3px;
+    }
+
+    /* ─── SERVICE DETAIL SECTIONS ────────────────────────────── */
+    .service-section {
+      padding: var(--section-pad) 0;
+      border-top: 1px solid var(--border);
+    }
+    .service-section:nth-child(even) { background: var(--canvas); }
+    .service-section:nth-child(odd) { background: var(--panel); }
+
+    /* Split band */
+    .split-band {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: clamp(2.5rem, 5vw, 5rem);
+      align-items: start;
+    }
+    .split-image-col {
+      position: relative;
+      align-self: stretch;
+    }
+    .split-image-col img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-radius: 8px;
+      display: block;
+    }
+    .split-content-col { display: flex; flex-direction: column; gap: 0; }
+    .service-body-text {
+      margin-top: 1.25rem;
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+    .service-body-text p { max-width: 60ch; }
+
+    /* Features list */
+    .service-features {
+      margin-top: 2rem;
+      display: flex;
+      flex-direction: column;
+      gap: 1.25rem;
+    }
+    .feature-item {
+      display: flex;
+      gap: 1rem;
+      align-items: flex-start;
+      padding: 1.25rem 1.5rem;
+      background: var(--panel-alt);
+      border-radius: 6px;
+      border: 1px solid var(--border);
+      transition: border-color 0.2s var(--ease-out);
+    }
+    .service-section:nth-child(odd) .feature-item { background: var(--canvas); }
+    .feature-item:hover { border-color: var(--brand-accent); }
+    .feature-icon {
+      flex-shrink: 0;
+      width: 28px; height: 28px;
+      margin-top: 1px;
+      color: var(--brand-accent);
+    }
+    .feature-content h4 { margin-bottom: 0.3rem; }
+    .feature-content p { font-size: 0.9375rem; max-width: none; }
+
+    /* Reverse layout for alternating sections */
+    .split-band.reverse { direction: rtl; }
+    .split-band.reverse > * { direction: ltr; }
+
+    @media (max-width: 900px) {
+      .split-band, .split-band.reverse { grid-template-columns: 1fr; direction: ltr; }
+      .split-image-col { order: -1; max-height: 360px; }
+      .split-image-col img { height: 100%; max-height: 360px; }
+    }
+
+    /* Service with no image (text-only layout) */
+    .service-text-only { max-width: 820px; }
+
+    /* ─── CTA BAND ───────────────────────────────────────────── */
+    #services-cta {
+      background: var(--brand-fg);
+      padding: var(--section-pad) 0;
+      position: relative;
+      overflow: hidden;
+    }
+    #services-cta::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(ellipse 70% 80% at 60% 50%, rgba(205, 62, 45, 0.12) 0%, transparent 70%);
+      pointer-events: none;
+    }
+    .cta-band-inner {
+      position: relative;
+      z-index: 1;
+      max-width: 760px;
+    }
+    #services-cta .kicker { color: rgba(205, 62, 45, 0.85); }
+    #services-cta h2 { color: #fff; }
+    #services-cta p { color: rgba(255,255,255,0.7); margin-top: 1.25rem; max-width: 62ch; }
+    .cta-actions {
+      margin-top: 2.25rem;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      align-items: center;
+    }
+
+    /* ─── CONTACT FORM ───────────────────────────────────────── */
+    #contact {
+      padding: var(--section-pad) 0;
+      background: var(--canvas);
+      border-top: 1px solid var(--border);
+    }
+    .contact-layout {
+      display: grid;
+      grid-template-columns: 1fr 1.5fr;
+      gap: clamp(3rem, 6vw, 6rem);
+      align-items: start;
+    }
+    @media (max-width: 860px) {
+      .contact-layout { grid-template-columns: 1fr; }
+    }
+    .contact-info h2 { margin-bottom: 1rem; }
+    .contact-info p { margin-bottom: 2rem; }
+    .contact-detail {
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+      margin-top: 1.5rem;
+    }
+    .contact-detail-item {
+      display: flex;
+      align-items: baseline;
+      gap: 0.6rem;
+      font-size: 0.9375rem;
+    }
+    .contact-detail-label {
+      font-weight: 600;
+      font-size: 0.75rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--brand-accent);
+      min-width: 60px;
+    }
+    .contact-detail-value { color: var(--text-secondary); }
+    .contact-detail-value a:hover { color: var(--brand-accent); }
+
+    .contact-form-wrap {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: clamp(1.75rem, 4vw, 2.75rem);
+    }
+    .form-group { margin-bottom: 1.25rem; }
+    .form-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1.25rem;
+    }
+    @media (max-width: 560px) { .form-row { grid-template-columns: 1fr; } }
+    label {
+      display: block;
+      font-size: 0.8125rem;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      color: var(--text-primary);
+      margin-bottom: 0.4rem;
+    }
+    input, textarea {
+      width: 100%;
+      background: var(--canvas);
+      border: 1.5px solid var(--border);
+      border-radius: 5px;
+      padding: 0.7rem 0.9rem;
+      font-family: var(--font-body);
+      font-size: 0.9375rem;
+      color: var(--text-primary);
+      transition: border-color 0.2s var(--ease-out), box-shadow 0.2s var(--ease-out);
+      outline: none;
+      -webkit-appearance: none;
+    }
+    input:focus, textarea:focus {
+      border-color: var(--brand-accent);
+      box-shadow: 0 0 0 3px rgba(205, 62, 45, 0.1);
+    }
+    textarea { min-height: 130px; resize: vertical; }
+    .form-submit-row { margin-top: 1.5rem; }
+    .form-message {
+      margin-top: 1rem;
+      padding: 0.8rem 1rem;
+      border-radius: 5px;
+      font-size: 0.9rem;
+      display: none;
+    }
+    .form-message.success { background: rgba(34, 150, 100, 0.1); color: #196040; border: 1px solid rgba(34, 150, 100, 0.3); display: block; }
+    .form-message.error { background: rgba(205, 62, 45, 0.07); color: var(--brand-accent-2); border: 1px solid rgba(205, 62, 45, 0.2); display: block; }
+
+    /* ─── SECTION NUMBER BADGE ───────────────────────────────── */
+    .service-index-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.6rem;
+      font-family: var(--font-display);
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--text-tertiary);
+      margin-bottom: 1rem;
+    }
+    .service-index-badge .badge-num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 24px; height: 24px;
+      background: var(--brand-accent);
+      color: #fff;
+      border-radius: 50%;
+      font-size: 0.7rem;
+      font-weight: 700;
+    }
+
+    /* ─── BACKGROUND PULSE ───────────────────────────────────── */
+    .bg-pulse {
+      position: absolute;
+      border-radius: 50%;
+      pointer-events: none;
+      z-index: 0;
+      filter: blur(80px);
+      opacity: 0;
+      animation: bgPulse 12s ease-in-out infinite;
+    }
+    @keyframes bgPulse {
+      0%, 100% { opacity: 0.03; transform: scale(1); }
+      50% { opacity: 0.07; transform: scale(1.1); }
+    }
+    @media (prefers-reduced-motion: reduce) { .bg-pulse { animation: none; opacity: 0.04; } }
+
+    /* ─── RESPONSIVE ─────────────────────────────────────────── */
+    @media (max-width: 720px) {
+      .lifecycle-grid { grid-template-columns: 1fr; }
+      .hero-scroll-cue { display: none; }
+    }
+    @media (max-height: 560px) {
+      .hero-scroll-cue { display: none; }
+    }
+  </style>
+<style id="split-band-fix">.split-band{align-items:stretch}.split-image-col img{height:100%;object-fit:cover}</style>
+</head>
+<body>
+<nav id="nav">
+  <style>
+    #nav {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 1000;
+      background: var(--brand-bg, #ffffff);
+      border-bottom: 1px solid transparent;
+      transition: border-color 0.3s ease, box-shadow 0.3s ease;
+      font-family: var(--font-body, 'Inter', system-ui, sans-serif);
+    }
+    #nav.scrolled {
+      border-color: rgba(17,17,17,0.08);
+      box-shadow: 0 2px 24px rgba(17,17,17,0.06);
+    }
+    #nav-inner {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 0 2rem;
+      height: 68px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 2rem;
+    }
+    #nav-logo {
+      text-decoration: none;
+      color: var(--brand-fg, #111111);
+      font-family: var(--font-display, 'Space Grotesk', system-ui, sans-serif);
+      font-size: 1.2rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      flex-shrink: 0;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+    #nav-logo span.accent {
+      color: var(--brand-accent, #cd3e2d);
+    }
+    #nav-links {
+      display: flex;
+      align-items: center;
+      gap: 0.25rem;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+    #nav-links > li {
+      position: relative;
+    }
+    #nav-links > li > a,
+    #nav-links > li > button {
+      display: flex;
+      align-items: center;
+      gap: 0.3rem;
+      padding: 0.45rem 0.75rem;
+      font-size: 0.875rem;
+      font-weight: 500;
+      color: var(--brand-fg, #111111);
+      text-decoration: none;
+      background: none;
+      border: none;
+      cursor: pointer;
+      border-radius: 6px;
+      transition: color 0.2s ease, background 0.2s ease;
+      white-space: nowrap;
+      font-family: var(--font-body, 'Inter', system-ui, sans-serif);
+      letter-spacing: 0.01em;
+    }
+    #nav-links > li > a:hover,
+    #nav-links > li > button:hover {
+      color: var(--brand-accent, #cd3e2d);
+      background: rgba(205,62,45,0.06);
+    }
+    #nav-links > li > a.active,
+    #nav-links > li > button.active {
+      color: var(--brand-accent, #cd3e2d);
+    }
+    .nav-chevron {
+      width: 12px;
+      height: 12px;
+      flex-shrink: 0;
+      transition: transform 0.2s ease;
+    }
+    #nav-links > li.open > button .nav-chevron {
+      transform: rotate(180deg);
+    }
+    .nav-dropdown {
+      position: absolute;
+      top: calc(100% + 8px);
+      left: 50%;
+      transform: translateX(-50%);
+      min-width: 200px;
+      background: var(--brand-bg, #ffffff);
+      border: 1px solid rgba(17,17,17,0.08);
+      border-radius: 10px;
+      box-shadow: 0 8px 32px rgba(17,17,17,0.1), 0 2px 8px rgba(17,17,17,0.06);
+      padding: 0.4rem;
+      list-style: none;
+      margin: 0;
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+      transition: opacity 0.18s ease, visibility 0.18s ease, transform 0.18s ease;
+      transform: translateX(-50%) translateY(-4px);
+    }
+    #nav-links > li.open .nav-dropdown {
+      opacity: 1;
+      visibility: visible;
+      pointer-events: auto;
+      transform: translateX(-50%) translateY(0);
+    }
+    .nav-dropdown li a {
+      display: block;
+      padding: 0.5rem 0.85rem;
+      font-size: 0.85rem;
+      font-weight: 500;
+      color: var(--brand-fg, #111111);
+      text-decoration: none;
+      border-radius: 6px;
+      transition: color 0.15s ease, background 0.15s ease;
+      font-family: var(--font-body, 'Inter', system-ui, sans-serif);
+    }
+    .nav-dropdown li a:hover {
+      color: var(--brand-accent, #cd3e2d);
+      background: rgba(205,62,45,0.06);
+    }
+    #nav-cta {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      flex-shrink: 0;
+    }
+    #nav-cta-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0.5rem 1.25rem;
+      background: var(--brand-accent, #cd3e2d);
+      color: #ffffff;
+      font-family: var(--font-body, 'Inter', system-ui, sans-serif);
+      font-size: 0.875rem;
+      font-weight: 600;
+      text-decoration: none;
+      border-radius: 6px;
+      letter-spacing: 0.01em;
+      transition: background 0.2s ease, transform 0.15s ease;
+      white-space: nowrap;
+    }
+    #nav-cta-btn:hover {
+      background: var(--brand-accent-2, #942d20);
+      transform: translateY(-1px);
+    }
+    #nav-hamburger {
+      display: none;
+      align-items: center;
+      justify-content: center;
+      width: 40px;
+      height: 40px;
+      background: none;
+      border: none;
+      cursor: pointer;
+      padding: 0;
+      border-radius: 6px;
+      transition: background 0.2s ease;
+    }
+    #nav-hamburger:hover {
+      background: rgba(17,17,17,0.06);
+    }
+    #nav-hamburger svg {
+      width: 22px;
+      height: 22px;
+      color: var(--brand-fg, #111111);
+    }
+    #nav-hamburger .bar {
+      transition: opacity 0.2s, transform 0.2s;
+      transform-origin: center;
+    }
+    #nav.mobile-open #nav-hamburger .bar-1 {
+      transform: rotate(45deg) translate(4.5px, 4.5px);
+    }
+    #nav.mobile-open #nav-hamburger .bar-2 {
+      opacity: 0;
+    }
+    #nav.mobile-open #nav-hamburger .bar-3 {
+      transform: rotate(-45deg) translate(4.5px, -4.5px);
+    }
+    #nav-mobile-panel {
+      display: none;
+      position: absolute;
+      top: 100%;
+      left: 0;
+      right: 0;
+      background: var(--brand-bg, #ffffff);
+      border-top: 1px solid rgba(17,17,17,0.08);
+      box-shadow: 0 8px 32px rgba(17,17,17,0.1);
+      padding: 1rem 2rem 1.5rem;
+      max-height: calc(100vh - 68px);
+      overflow-y: auto;
+    }
+    #nav.mobile-open #nav-mobile-panel {
+      display: block;
+    }
+    .mobile-nav-links {
+      list-style: none;
+      margin: 0 0 1.25rem 0;
+      padding: 0;
+    }
+    .mobile-nav-links > li > a,
+    .mobile-nav-links > li > button {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      width: 100%;
+      padding: 0.7rem 0;
+      font-size: 1rem;
+      font-weight: 500;
+      color: var(--brand-fg, #111111);
+      text-decoration: none;
+      background: none;
+      border: none;
+      border-bottom: 1px solid rgba(17,17,17,0.06);
+      cursor: pointer;
+      font-family: var(--font-body, 'Inter', system-ui, sans-serif);
+      transition: color 0.15s ease;
+    }
+    .mobile-nav-links > li > a:hover,
+    .mobile-nav-links > li > button:hover {
+      color: var(--brand-accent, #cd3e2d);
+    }
+    .mobile-nav-links > li > a.active {
+      color: var(--brand-accent, #cd3e2d);
+    }
+    .mobile-submenu {
+      list-style: none;
+      margin: 0;
+      padding: 0 0 0 1rem;
+      display: none;
+    }
+    .mobile-nav-links > li.open .mobile-submenu {
+      display: block;
+    }
+    .mobile-submenu li a {
+      display: block;
+      padding: 0.55rem 0;
+      font-size: 0.9rem;
+      color: rgba(17,17,17,0.65);
+      text-decoration: none;
+      border-bottom: 1px solid rgba(17,17,17,0.04);
+      font-family: var(--font-body, 'Inter', system-ui, sans-serif);
+      transition: color 0.15s ease;
+    }
+    .mobile-submenu li a:hover {
+      color: var(--brand-accent, #cd3e2d);
+    }
+    #nav-mobile-cta {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      padding: 0.75rem 1.5rem;
+      background: var(--brand-accent, #cd3e2d);
+      color: #ffffff;
+      font-family: var(--font-body, 'Inter', system-ui, sans-serif);
+      font-size: 0.95rem;
+      font-weight: 600;
+      text-decoration: none;
+      border-radius: 6px;
+      text-align: center;
+      transition: background 0.2s ease;
+    }
+    #nav-mobile-cta:hover {
+      background: var(--brand-accent-2, #942d20);
+    }
+    @media (max-width: 900px) {
+      #nav-links,
+      #nav-cta {
+        display: none;
+      }
+      #nav-hamburger {
+        display: flex;
+      }
+    }
+    @media (max-width: 480px) {
+      #nav-inner {
+        padding: 0 1.25rem;
+      }
+    }
+  </style>
+
+  <div id="nav-inner">
+    <a href="/" id="nav-logo">
+      MOTM<span class="accent">.</span>tech
+    </a>
+
+    <ul id="nav-links">
+      <li>
+        <a href="/services">Services</a>
+      </li>
+      <li>
+        <a href="/who-we-serve">Who We Serve</a>
+      </li>
+      <li>
+        <a href="/approach">Approach</a>
+      </li>
+      <li>
+        <a href="/regions">Regions</a>
+      </li>
+      <li>
+        <a href="/insights">Insights</a>
+      </li>
+    </ul>
+
+    <div id="nav-cta">
+      <a href="/contact" id="nav-cta-btn">Get in Touch</a>
+    </div>
+
+    <button id="nav-hamburger" aria-label="Open navigation menu" aria-expanded="false" aria-controls="nav-mobile-panel">
+      <svg viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+        <line class="bar bar-1" x1="2" y1="5.5" x2="20" y2="5.5"/>
+        <line class="bar bar-2" x1="2" y1="11" x2="20" y2="11"/>
+        <line class="bar bar-3" x1="2" y1="16.5" x2="20" y2="16.5"/>
+      </svg>
+    </button>
+  </div>
+
+  <div id="nav-mobile-panel" role="navigation" aria-label="Mobile navigation">
+    <ul class="mobile-nav-links">
+      <li><a href="/services">Services</a></li>
+      <li><a href="/who-we-serve">Who We Serve</a></li>
+      <li><a href="/approach">Approach</a></li>
+      <li><a href="/regions">Regions</a></li>
+      <li><a href="/insights">Insights</a></li>
+    </ul>
+    <a href="/contact" id="nav-mobile-cta">Get in Touch</a>
+  </div>
+
+  <script>
+    (function () {
+      var nav = document.getElementById('nav');
+      var hamburger = document.getElementById('nav-hamburger');
+      var mobilePanel = document.getElementById('nav-mobile-panel');
+
+      // Scroll shadow
+      function onScroll() {
+        if (window.scrollY > 12) {
+          nav.classList.add('scrolled');
+        } else {
+          nav.classList.remove('scrolled');
+        }
+      }
+      window.addEventListener('scroll', onScroll, { passive: true });
+      onScroll();
+
+      // Hamburger toggle
+      hamburger.addEventListener('click', function () {
+        var isOpen = nav.classList.toggle('mobile-open');
+        hamburger.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+      });
+
+      // Close mobile panel on outside click
+      document.addEventListener('click', function (e) {
+        if (!nav.contains(e.target)) {
+          nav.classList.remove('mobile-open');
+          hamburger.setAttribute('aria-expanded', 'false');
+        }
+      });
+
+      // Active state via pathname
+      var path = window.location.pathname.replace(/\/$/, '') || '/';
+      var allLinks = nav.querySelectorAll('a[href]');
+      allLinks.forEach(function (a) {
+        var href = a.getAttribute('href').replace(/\/$/, '') || '/';
+        if (href === path) {
+          a.classList.add('active');
+        }
+      });
+    })();
+  </script>
+</nav>
+
+  <a href="#main" class="skip-link">Skip to main content</a>
+
+  <main id="main" tabindex="-1">
+
+    <!-- ═══════════ HERO ═══════════ -->
+    <section class="page-hero" id="services-hero" aria-labelledby="hero-heading">
+      <div class="page-hero-bg" role="img" aria-label="Aerial illustration of a structured channel distribution network"></div>
+      <div class="page-hero-scrim" aria-hidden="true"></div>
+      <div class="page-hero-content container">
+        <div class="page-hero-inner">
+          <span class="page-hero-kicker kicker reveal">Seven Services. One Channel Lifecycle.</span>
+          <h1 id="hero-heading" class="reveal reveal-delay-1">
+            Every Service You Need. <span class="accent-word">One Connected</span> Channel Lifecycle.
+          </h1>
+          <p class="lead reveal reveal-delay-2">
+            Building a productive dealer or distributor network is not a single event. It is a sequence of decisions, each one influencing the next, and a weak link at any stage compounds into missed revenue, inactive territories, and management time spent on the wrong partners.
+          </p>
+          <p class="lead reveal reveal-delay-3" style="margin-top:0.75rem;">
+            DealerGTM provides seven specialist services covering the full channel lifecycle: from defining the right partner profile and finding qualified candidates, through structured appointment and due diligence, into onboarding, activation, and ongoing performance management. Research-driven, criteria-based, and exclusively focused on B2B manufacturers operating across international markets.
+          </p>
+          <div class="page-hero-actions reveal reveal-delay-4">
+            <a href="#services-lifecycle-diagram" class="btn btn-primary">See the Full Lifecycle</a>
+            <a href="#contact" class="btn btn-outline" style="color:#fff; border-color:rgba(255,255,255,0.4);">Discuss Your Brief</a>
+          </div>
+        </div>
+      </div>
+      <div class="hero-scroll-cue" aria-hidden="true">
+        <span>Scroll</span>
+        <div class="scroll-line"></div>
+      </div>
+    </section>
+
+    <!-- ═══════════ MARQUEE ═══════════ -->
+    <div class="marquee-band" aria-hidden="true">
+      <div class="marquee-track">
+        <!-- first set -->
+        <span class="marquee-item"><span class="marquee-dot"></span>Distributor Identification</span>
+        <span class="marquee-item"><span class="marquee-dot"></span>Dealer Appointment</span>
+        <span class="marquee-item"><span class="marquee-dot"></span>Channel Partner Search</span>
+        <span class="marquee-item"><span class="marquee-dot"></span>Partner Due Diligence</span>
+        <span class="marquee-item"><span class="marquee-dot"></span>Territory Mapping</span>
+        <span class="marquee-item"><span class="marquee-dot"></span>Onboarding &amp; Activation</span>
+        <span class="marquee-item"><span class="marquee-dot"></span>Performance Management</span>
+        <span class="marquee-item"><span class="marquee-dot"></span>B2B Manufacturers</span>
+        <span class="marquee-item"><span class="marquee-dot"></span>International Markets</span>
+        <span class="marquee-item"><span class="marquee-dot"></span>Industrial Channels</span>
+        <!-- duplicate for seamless loop -->
+        <span class="marquee-item"><span class="marquee-dot"></span>Distributor Identification</span>
+        <span class="marquee-item"><span class="marquee-dot"></span>Dealer Appointment</span>
+        <span class="marquee-item"><span class="marquee-dot"></span>Channel Partner Search</span>
+        <span class="marquee-item"><span class="marquee-dot"></span>Partner Due Diligence</span>
+        <span class="marquee-item"><span class="marquee-dot"></span>Territory Mapping</span>
+        <span class="marquee-item"><span class="marquee-dot"></span>Onboarding &amp; Activation</span>
+        <span class="marquee-item"><span class="marquee-dot"></span>Performance Management</span>
+        <span class="marquee-item"><span class="marquee-dot"></span>B2B Manufacturers</span>
+        <span class="marquee-item"><span class="marquee-dot"></span>International Markets</span>
+        <span class="marquee-item"><span class="marquee-dot"></span>Industrial Channels</span>
+      </div>
+    </div>
+
+    <!-- ═══════════ LIFECYCLE DIAGRAM ═══════════ -->
+    <section id="services-lifecycle-diagram" aria-labelledby="lifecycle-heading" style="background: var(--canvas); padding: var(--section-pad) 0;">
+      <div class="container">
+        <div class="section-intro reveal">
+          <span class="kicker">The Channel Lifecycle</span>
+          <h2 id="lifecycle-heading">Six Stages, Seven Services</h2>
+          <hr class="section-rule" aria-hidden="true">
+          <p class="lead" style="margin-top:1.25rem;">
+            Most channel problems, the wrong partner, inactive territory, post-signing drift, are traceable to a gap at one of six lifecycle stages. DealerGTM's services are structured around those stages, and they hand off to each other. A manufacturer can engage at the stage that matches their current situation, or run the full sequence when building a network from the ground up.
+          </p>
+        </div>
+
+        <div class="lifecycle-grid">
+
+          <div class="lifecycle-card reveal reveal-delay-1">
+            <div class="lifecycle-stage-num" aria-hidden="true">01</div>
+            <h3>Identify</h3>
+            <p>Define what a qualified partner looks like for your product, market, and route-to-market requirements, before sourcing begins.</p>
+            <span class="lifecycle-service-tag">Distributor Identification &middot; Channel Partner Search</span>
+          </div>
+
+          <div class="lifecycle-card reveal reveal-delay-2">
+            <div class="lifecycle-stage-num" aria-hidden="true">02</div>
+            <h3>Evaluate</h3>
+            <p>Screen candidates against documented criteria. Surface conflicts, coverage gaps, financial instability, and service weaknesses before any commitment is made.</p>
+            <span class="lifecycle-service-tag">Partner Due Diligence</span>
+          </div>
+
+          <div class="lifecycle-card reveal reveal-delay-3">
+            <div class="lifecycle-stage-num" aria-hidden="true">03</div>
+            <h3>Map</h3>
+            <p>Ground every partner search and territory decision in where your customers and opportunity actually sit, not inherited boundaries or a candidate's claimed geography.</p>
+            <span class="lifecycle-service-tag">Territory Mapping</span>
+          </div>
+
+          <div class="lifecycle-card reveal reveal-delay-4">
+            <div class="lifecycle-stage-num" aria-hidden="true">04</div>
+            <h3>Appoint</h3>
+            <p>Move from shortlist to signed partner using a structured evaluation framework that produces defensible, documented appointment decisions.</p>
+            <span class="lifecycle-service-tag">Dealer Appointment</span>
+          </div>
+
+          <div class="lifecycle-card reveal reveal-delay-5">
+            <div class="lifecycle-stage-num" aria-hidden="true">05</div>
+            <h3>Onboard &amp; Activate</h3>
+            <p>Take partners from signed to productive using a repeatable activation process, not a product deck hand-off.</p>
+            <span class="lifecycle-service-tag">Channel Onboarding &amp; Activation</span>
+          </div>
+
+          <div class="lifecycle-card reveal reveal-delay-6">
+            <div class="lifecycle-stage-num" aria-hidden="true">06</div>
+            <h3>Manage</h3>
+            <p>Maintain a consistent review cadence across your partner network. Distinguish underperformers who need replacing from those who need better enablement or a corrected territory.</p>
+            <span class="lifecycle-service-tag">Distributor Performance Management</span>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════ SERVICE 1: DISTRIBUTOR IDENTIFICATION ═══════════ -->
+    <section id="services-distributor-identification" class="service-section" aria-labelledby="svc1-heading">
+      <div class="container">
+        <div class="split-band">
+          <div class="split-image-col reveal">
+            <img src="assets/distributor-identification.jpg" alt="Researcher reviewing a structured distributor candidate shortlist" loading="lazy">
+          </div>
+          <div class="split-content-col">
+            <div class="reveal">
+              <div class="service-index-badge"><span class="badge-num">1</span>Service One</div>
+              <h2 id="svc1-heading">Distributor Identification</h2>
+              <hr class="section-rule" aria-hidden="true">
+            </div>
+            <div class="service-body-text reveal reveal-delay-1">
+              <p>Finding the right distributor starts with knowing precisely what you are looking for. Generic directories can return dozens of names, but without a defined profile, sorting through them consumes months of internal time and rarely produces candidates who genuinely fit your product, territory, and customer requirements.</p>
+              <p>DealerGTM builds a specific distributor profile first: the technical capabilities, geographic coverage, customer relationships, service infrastructure, and commercial model that a viable candidate must demonstrate. Sourcing and screening then run against that profile, not against a broad category or a market sector. The result is a shortlist of qualified candidates, not a list of possibilities that still requires weeks of internal triage.</p>
+            </div>
+            <ul class="service-features" aria-label="Key elements of Distributor Identification">
+              <li class="feature-item reveal reveal-delay-2">
+                <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h11"/></svg>
+                <div class="feature-content">
+                  <h4>Profile before sourcing</h4>
+                  <p>Criteria are defined and agreed before any candidate is approached, so every shortlisted name is measured against the same standard.</p>
+                </div>
+              </li>
+              <li class="feature-item reveal reveal-delay-3">
+                <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+                <div class="feature-content">
+                  <h4>Active outbound research</h4>
+                  <p>Candidates are identified through structured research, not directory scrapes or passive inbound responses.</p>
+                </div>
+              </li>
+              <li class="feature-item reveal reveal-delay-4">
+                <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2"/><rect x="9" y="3" width="6" height="4" rx="1"/><path d="M9 12h6M9 16h4"/></svg>
+                <div class="feature-content">
+                  <h4>Screened shortlists</h4>
+                  <p>Candidates presented have already been assessed against your profile, reducing the time your team spends on unqualified conversations.</p>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════ SERVICE 2: DEALER APPOINTMENT ═══════════ -->
+    <section id="services-dealer-appointment" class="service-section" aria-labelledby="svc2-heading">
+      <div class="container">
+        <div class="service-text-only">
+          <div class="reveal">
+            <div class="service-index-badge"><span class="badge-num">2</span>Service Two</div>
+            <h2 id="svc2-heading">Dealer Appointment</h2>
+            <hr class="section-rule" aria-hidden="true">
+          </div>
+          <div class="service-body-text reveal reveal-delay-1">
+            <p>Appointing the wrong dealer is a cost that rarely shows up immediately. It surfaces six to twelve months later in missed revenue targets, an inactive territory, or management time consumed by a relationship that was always misaligned. The underlying cause is usually the same: appointment decisions made without a consistent evaluation framework, based on early enthusiasm rather than verified capability.</p>
+            <p>DealerGTM structures the appointment process around documented, criteria-based evaluation. Each candidate is assessed against the same framework, covering commercial fit, technical capability, territory coverage, and customer alignment, and the output is a formal evaluation report, not just a recommendation. That documentation supports confident internal decision-making and produces appointment decisions that are defensible to boards, regional leadership, or distribution partners who ask why a particular dealer was chosen.</p>
+          </div>
+          <ul class="service-features" style="max-width: 820px;" aria-label="Key elements of Dealer Appointment">
+            <li class="feature-item reveal reveal-delay-2">
+              <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M9 9h6M9 12h6M9 15h4"/></svg>
+              <div class="feature-content">
+                <h4>Consistent evaluation framework</h4>
+                <p>Every candidate is assessed against the same documented criteria, removing the inconsistency that comes from sequential conversations managed across different internal stakeholders.</p>
+              </div>
+            </li>
+            <li class="feature-item reveal reveal-delay-3">
+              <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+              <div class="feature-content">
+                <h4>Criteria-based reports</h4>
+                <p>Evaluation outputs are documented, not verbal. That supports internal sign-off processes and creates a clear record of how appointment decisions were reached.</p>
+              </div>
+            </li>
+            <li class="feature-item reveal reveal-delay-4">
+              <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+              <div class="feature-content">
+                <h4>Defensible decisions</h4>
+                <p>A structured process produces an appointment decision that can be explained and justified, to leadership, to legal, and to the market.</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════ SERVICE 3: CHANNEL PARTNER SEARCH ═══════════ -->
+    <section id="services-channel-partner-search" class="service-section" aria-labelledby="svc3-heading">
+      <div class="container">
+        <div class="service-text-only">
+          <div class="reveal">
+            <div class="service-index-badge"><span class="badge-num">3</span>Service Three</div>
+            <h2 id="svc3-heading">Channel Partner Search</h2>
+            <hr class="section-rule" aria-hidden="true">
+          </div>
+          <div class="service-body-text reveal reveal-delay-1">
+            <p>Not every route-to-market requires a distributor. Depending on your product, margin structure, and customer engagement model, an agent, manufacturer's representative, or value-added reseller may be a more effective fit. And for any of those partner types, the quality of the search determines the quality of the shortlist.</p>
+            <p>DealerGTM runs outbound, research-driven partner searches across all channel partner types. The process begins with clarifying which partner model best fits your commercial requirements, then sources and qualifies candidates through active research rather than directory lists or inbound responses. Teams that have previously run directory-based searches and found candidate quality too inconsistent will find this approach produces a materially different result.</p>
+          </div>
+          <ul class="service-features" style="max-width: 820px;" aria-label="Key elements of Channel Partner Search">
+            <li class="feature-item reveal reveal-delay-2">
+              <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z"/></svg>
+              <div class="feature-content">
+                <h4>Partner-type clarity first</h4>
+                <p>Before searching, the right partner model for your route-to-market is confirmed, distributor, agent, representative, or other, so the search is structured around the right profile from the start.</p>
+              </div>
+            </li>
+            <li class="feature-item reveal reveal-delay-3">
+              <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+              <div class="feature-content">
+                <h4>Active, outbound sourcing</h4>
+                <p>Candidates are identified through structured market research, not passive directory searches or inbound enquiries.</p>
+              </div>
+            </li>
+            <li class="feature-item reveal reveal-delay-4">
+              <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87"/><path d="M16 3.13a4 4 0 010 7.75"/></svg>
+              <div class="feature-content">
+                <h4>Qualified shortlists</h4>
+                <p>Every candidate presented has been assessed against your defined profile, so your team's time is spent on meaningful conversations, not initial filtering.</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════ SERVICE 4: PARTNER DUE DILIGENCE ═══════════ -->
+    <section id="services-partner-due-diligence" class="service-section" aria-labelledby="svc4-heading">
+      <div class="container">
+        <div class="split-band reverse">
+          <div class="split-image-col reveal">
+            <img src="assets/partner-due-diligence.jpg" alt="Hands reviewing partner due diligence evaluation documents on a table" loading="lazy">
+          </div>
+          <div class="split-content-col">
+            <div class="reveal">
+              <div class="service-index-badge"><span class="badge-num">4</span>Service Four</div>
+              <h2 id="svc4-heading">Partner Due Diligence</h2>
+              <hr class="section-rule" aria-hidden="true">
+            </div>
+            <div class="service-body-text reveal reveal-delay-1">
+              <p>A standard sales conversation with a prospective distributor will not surface the risks that matter most. Portfolio conflicts, overstated customer coverage, weak after-sales resourcing, and financial instability are rarely volunteered, and they are rarely visible from the materials a candidate presents.</p>
+              <p>DealerGTM's Partner Due Diligence service investigates these dimensions before appointment, not after. Portfolio conflicts are assessed to determine whether a candidate's existing lines create direct competition or channel confusion for your products. Coverage claims are verified against actual customer relationships and operational footprint, not stated territory boundaries.</p>
+            </div>
+            <ul class="service-features" aria-label="Key elements of Partner Due Diligence">
+              <li class="feature-item reveal reveal-delay-2">
+                <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+                <div class="feature-content">
+                  <h4>Portfolio conflict assessment</h4>
+                  <p>Identifies competing or conflicting lines in a candidate's current portfolio before those conflicts become a post-appointment problem.</p>
+                </div>
+              </li>
+              <li class="feature-item reveal reveal-delay-3">
+                <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1 6s3-3 5-3 6 6 9 6 5-3 5-3v12s-3 3-5 3-6-6-9-6-5 3-5 3z"/></svg>
+                <div class="feature-content">
+                  <h4>Coverage verification</h4>
+                  <p>Tests coverage claims against actual customer relationships and operational presence, not just the map a candidate draws in a first meeting.</p>
+                </div>
+              </li>
+              <li class="feature-item reveal reveal-delay-4">
+                <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v16"/></svg>
+                <div class="feature-content">
+                  <h4>Service and technical capacity</h4>
+                  <p>Confirms whether a candidate has the resourcing to support your product category after the sale, not just represent it before.</p>
+                </div>
+              </li>
+              <li class="feature-item reveal reveal-delay-5">
+                <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 000 7h5a3.5 3.5 0 010 7H6"/></svg>
+                <div class="feature-content">
+                  <h4>Financial stability review</h4>
+                  <p>Assesses whether a prospective partner is financially stable enough to invest in the relationship and sustain it through a realistic sales cycle.</p>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════ SERVICE 5: TERRITORY MAPPING ═══════════ -->
+    <section id="services-territory-mapping" class="service-section" aria-labelledby="svc5-heading">
+      <div class="container">
+        <div class="split-band">
+          <div class="split-image-col reveal">
+            <img src="assets/territory-mapping.jpg" alt="Clean territory map with geometric overlays marking customer density and partner coverage zones" loading="lazy">
+          </div>
+          <div class="split-content-col">
+            <div class="reveal">
+              <div class="service-index-badge"><span class="badge-num">5</span>Service Five</div>
+              <h2 id="svc5-heading">Territory Mapping</h2>
+              <hr class="section-rule" aria-hidden="true">
+            </div>
+            <div class="service-body-text reveal reveal-delay-1">
+              <p>Many distributor networks are built on boundaries that were never properly designed. Territories inherited from previous arrangements, drawn around a sales rep's home location, or defined by a candidate distributor's own claimed geography, rather than where the customers and the commercial opportunity actually sit.</p>
+              <p>The result is predictable: whitespace left unaddressed in markets with real potential, while management attention and partner capacity are concentrated in territories that were never as valuable as assumed. DealerGTM's Territory Mapping service grounds every partner search and appointment decision in a structured analysis of where your customers are, where density of opportunity exists, and how territory boundaries should be configured to match both. This is the foundation that makes the rest of the channel lifecycle work, because if the territories are wrong, the best partner in the wrong geography will still underperform.</p>
+            </div>
+            <ul class="service-features" aria-label="Key elements of Territory Mapping">
+              <li class="feature-item reveal reveal-delay-2">
+                <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+                <div class="feature-content">
+                  <h4>Customer-led boundaries</h4>
+                  <p>Territory configurations are based on where your customers and prospects are located, not historical lines or a distributor's preferred footprint.</p>
+                </div>
+              </li>
+              <li class="feature-item reveal reveal-delay-3">
+                <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                <div class="feature-content">
+                  <h4>Whitespace identification</h4>
+                  <p>Markets with genuine opportunity that current network coverage is missing are identified and factored into partner search briefs.</p>
+                </div>
+              </li>
+              <li class="feature-item reveal reveal-delay-4">
+                <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+                <div class="feature-content">
+                  <h4>Foundation for partner search</h4>
+                  <p>Territory Mapping directly informs Distributor Identification and Channel Partner Search briefs, ensuring candidates are sourced for the right geographies from the outset.</p>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════ SERVICE 6: ONBOARDING & ACTIVATION ═══════════ -->
+    <section id="services-onboarding-activation" class="service-section" aria-labelledby="svc6-heading">
+      <div class="container">
+        <div class="service-text-only">
+          <div class="reveal">
+            <div class="service-index-badge"><span class="badge-num">6</span>Service Six</div>
+            <h2 id="svc6-heading">Channel Onboarding &amp; Activation</h2>
+            <hr class="section-rule" aria-hidden="true">
+          </div>
+          <div class="service-body-text reveal reveal-delay-1">
+            <p>Signing a new distributor or dealer is not the finish line. It is the point at which the investment in identification, evaluation, and appointment either converts into pipeline, or quietly dissipates. Most channel investment lost post-appointment is lost in the gap between signing and genuine productivity: a product catalog shared, a few early calls, and then drift.</p>
+            <p>DealerGTM's Channel Onboarding &amp; Activation service is a structured, repeatable process designed to move partners from signed to productive. It covers the commercial, technical, and operational dimensions that determine whether a new partner can actually go to market for your products. For manufacturers appointing multiple partners simultaneously, the process is designed to scale, consistent across markets and partner types, without requiring the same internal resource to be replicated in every territory.</p>
+          </div>
+          <ul class="service-features" style="max-width: 820px;" aria-label="Key elements of Channel Onboarding and Activation">
+            <li class="feature-item reveal reveal-delay-2">
+              <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h11"/></svg>
+              <div class="feature-content">
+                <h4>Structured activation plan</h4>
+                <p>Partners start with a clear plan, milestones, responsibilities, and timelines, not an open-ended ramp period with no defined expectations.</p>
+              </div>
+            </li>
+            <li class="feature-item reveal reveal-delay-3">
+              <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 3h6a4 4 0 014 4v14a3 3 0 00-3-3H2z"/><path d="M22 3h-6a4 4 0 00-4 4v14a3 3 0 013-3h7z"/></svg>
+              <div class="feature-content">
+                <h4>Commercial and technical readiness</h4>
+                <p>Covers both the commercial knowledge a partner needs to sell effectively and the technical understanding required to support customers through a buying decision.</p>
+              </div>
+            </li>
+            <li class="feature-item reveal reveal-delay-4">
+              <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
+              <div class="feature-content">
+                <h4>Repeatable at scale</h4>
+                <p>The process is designed to work consistently across multiple simultaneous partner appointments, so manufacturers expanding into several territories at once do not need to build a bespoke onboarding approach for each one.</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════ SERVICE 7: PERFORMANCE MANAGEMENT ═══════════ -->
+    <section id="services-performance-management" class="service-section" aria-labelledby="svc7-heading">
+      <div class="container">
+        <div class="split-band reverse">
+          <div class="split-image-col reveal">
+            <img src="assets/performance-management.jpg" alt="Two professionals conducting a structured distributor performance review meeting" loading="lazy">
+          </div>
+          <div class="split-content-col">
+            <div class="reveal">
+              <div class="service-index-badge"><span class="badge-num">7</span>Service Seven</div>
+              <h2 id="svc7-heading">Distributor Performance Management</h2>
+              <hr class="section-rule" aria-hidden="true">
+            </div>
+            <div class="service-body-text reveal reveal-delay-1">
+              <p>Channel networks that perform well in year one frequently drift without a structured review process. Underperformance accumulates quietly, not in a single missed quarter, but across months of low activity, poor visibility, and conversations that reassure without resolving anything. By the time the problem becomes undeniable at an annual renewal, the cost in lost opportunity is already significant.</p>
+              <p>DealerGTM's Distributor Performance Management service introduces a regular, structured review cadence across your partner network. Reviews are consistent in format and frequency, which matters when managing multiple partners across different territories and regional managers, where informal approaches produce inconsistent oversight and make it difficult to compare performance across the network. Critically, the process is designed to distinguish between partners who are genuinely underperforming and need to be replaced, and those who are underperforming for addressable reasons. Those are different problems. Acting on the wrong diagnosis is expensive in either direction.</p>
+            </div>
+            <ul class="service-features" aria-label="Key elements of Distributor Performance Management">
+              <li class="feature-item reveal reveal-delay-2">
+                <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+                <div class="feature-content">
+                  <h4>Structured review cadence</h4>
+                  <p>Regular, consistent reviews replace the informal check-ins that allow underperformance to go unaddressed until renewal decisions are already overdue.</p>
+                </div>
+              </li>
+              <li class="feature-item reveal reveal-delay-3">
+                <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
+                <div class="feature-content">
+                  <h4>Consistent across the network</h4>
+                  <p>The same review framework is applied across all partners, giving leadership a reliable basis for comparing performance across territories and regions.</p>
+                </div>
+              </li>
+              <li class="feature-item reveal reveal-delay-4">
+                <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg>
+                <div class="feature-content">
+                  <h4>Replace versus enable</h4>
+                  <p>The process distinguishes between a partner who needs replacing and one who needs better enablement or a corrected territory, so the right action is taken for the right reason.</p>
+                </div>
+              </li>
+              <li class="feature-item reveal reveal-delay-5">
+                <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+                <div class="feature-content">
+                  <h4>Ahead of renewal decisions</h4>
+                  <p>Regular performance data means renewal and expansion decisions are based on evidence, not on a scramble for context in the weeks before a contract date.</p>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════ CTA BAND ═══════════ -->
+    <section id="services-cta" aria-labelledby="cta-heading">
+      <div class="bg-pulse" style="width:600px; height:600px; background:var(--brand-accent); top:-100px; right:-100px;" aria-hidden="true"></div>
+      <div class="container">
+        <div class="cta-band-inner">
+          <span class="kicker reveal">Get Started</span>
+          <h2 id="cta-heading" class="reveal reveal-delay-1">Tell Us Where You Are in Your Channel Build</h2>
+          <p class="reveal reveal-delay-2">Whether you are entering a new market, replacing a distributor that is not performing, expanding an existing network, or looking for better visibility across your current partners, the right starting point depends on your specific situation. Speak with DealerGTM about which service or combination of services fits where you are now.</p>
+          <div class="cta-actions reveal reveal-delay-3">
+            <a href="#contact" class="btn btn-primary">Discuss Your Channel Brief</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════ CONTACT FORM ═══════════ -->
+    <section id="contact" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="contact-layout">
+          <div class="contact-info reveal">
+            <span class="kicker">Contact</span>
+            <h2 id="contact-heading">Start a Conversation</h2>
+            <hr class="section-rule" aria-hidden="true">
+            <p style="margin-top:1.25rem;">Tell us about your channel situation. We'll respond within one business day to arrange a call or discuss your brief directly.</p>
+            <div class="contact-detail">
+              <div class="contact-detail-item">
+                <span class="contact-detail-label">Email</span>
+                <span class="contact-detail-value"><a href="mailto:hello@motm.tech">hello@motm.tech</a></span>
+              </div>
+            </div>
+          </div>
+          <div class="contact-form-wrap reveal reveal-delay-1">
+            <form id="contact-form" novalidate aria-label="Contact DealerGTM">
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="cf-name">Name <span aria-hidden="true" style="color:var(--brand-accent)">*</span></label>
+                  <input type="text" id="cf-name" name="name" placeholder="Your name" required autocomplete="name">
+                </div>
+                <div class="form-group">
+                  <label for="cf-email">Email <span aria-hidden="true" style="color:var(--brand-accent)">*</span></label>
+                  <input type="email" id="cf-email" name="email" placeholder="you@company.com" required autocomplete="email">
+                </div>
+              </div>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="cf-phone">Phone</label>
+                  <input type="tel" id="cf-phone" name="phone" placeholder="+1 000 000 0000" autocomplete="tel">
+                </div>
+                <div class="form-group">
+                  <label for="cf-company">Company</label>
+                  <input type="text" id="cf-company" name="company" placeholder="Your company" autocomplete="organization">
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="cf-message">Message <span aria-hidden="true" style="color:var(--brand-accent)">*</span></label>
+                <textarea id="cf-message" name="message" placeholder="Tell us about your current channel situation, the markets you're working in, and what you're trying to achieve." required></textarea>
+              </div>
+              <div class="form-submit-row">
+                <button type="submit" class="btn btn-primary" id="cf-submit">Send Message</button>
+              </div>
+              <div class="form-message" id="cf-msg" role="alert" aria-live="polite"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <script>
+    const PROJECT_ID = "dealergtm";
+
+    /* ─── REVEAL ON SCROLL ─────────────────────────────── */
+    (function () {
+      const els = document.querySelectorAll('.reveal');
+      if (!els.length) return;
+      const obs = new IntersectionObserver((entries) => {
+        entries.forEach(e => {
+          if (e.isIntersecting) {
+            e.target.classList.add('in');
+            obs.unobserve(e.target);
+          }
+        });
+      }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+      els.forEach(el => obs.observe(el));
+
+      // Trigger immediately visible elements
+      function checkVisible() {
+        els.forEach(el => {
+          const r = el.getBoundingClientRect();
+          if (r.top < window.innerHeight && r.bottom > 0) {
+            el.classList.add('in');
+            obs.unobserve(el);
+          }
+        });
+      }
+      checkVisible();
+    })();
+
+    /* ─── PAUSE ANIMATIONS ON HIDDEN TABS ──────────────── */
+    document.addEventListener('visibilitychange', () => {
+      if (document.hidden) {
+        document.body.classList.add('paused');
+      } else {
+        document.body.classList.remove('paused');
+      }
+    });
+
+    /* ─── CONTACT FORM ──────────────────────────────────── */
+    (function () {
+      const form = document.getElementById('contact-form');
+      const msgEl = document.getElementById('cf-msg');
+      const submitBtn = document.getElementById('cf-submit');
+
+      if (!form) return;
+
+      form.addEventListener('submit', async function (e) {
+        e.preventDefault();
+        msgEl.className = 'form-message';
+        msgEl.textContent = '';
+
+        const name = form.querySelector('#cf-name').value.trim();
+        const email = form.querySelector('#cf-email').value.trim();
+        const phone = form.querySelector('#cf-phone').value.trim();
+        const company = form.querySelector('#cf-company').value.trim();
+        const message = form.querySelector('#cf-message').value.trim();
+
+        if (!name || !email || !message) {
+          msgEl.className = 'form-message error';
+          msgEl.textContent = 'Please fill in your name, email, and message.';
+          return;
+        }
+
+        submitBtn.disabled = true;
+        submitBtn.textContent = 'Sending...';
+
+        try {
+          const res = await fetch('https://studio.b2botix.ai/api/leads', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ projectId: PROJECT_ID, name, email, phone, company, message })
+          });
+
+          if (res.ok) {
+            msgEl.className = 'form-message success';
+            msgEl.textContent = 'Thank you. We\'ll be in touch within one business day.';
+            form.reset();
+          } else {
+            let errText = 'Something went wrong. Please try again or email us directly.';
+            try {
+              const data = await res.json();
+              if (data && data.error) errText = data.error;
+            } catch (_) {}
+            msgEl.className = 'form-message error';
+            msgEl.textContent = errText;
+          }
+        } catch (err) {
+          msgEl.className = 'form-message error';
+          msgEl.textContent = 'Unable to send. Please email us directly at hello@motm.tech.';
+        } finally {
+          submitBtn.disabled = false;
+          submitBtn.textContent = 'Send Message';
+        }
+      });
+    })();
+  </script>
+
+  <style>
+    /* Pause all animations on hidden tab */
+    body.paused *,
+    body.paused *::before,
+    body.paused *::after {
+      animation-play-state: paused !important;
+    }
+    /* Retire entrance stagger delays after they complete, so hover interactions aren't laggy */
+    .lifecycle-card.in { transition-delay: 0s; }
+    .feature-item.in { transition-delay: 0s; }
+  </style>
+
+<footer id="footer">
+  <style>
+    #footer {
+      background: var(--brand-fg, #111111);
+      color: rgba(255,255,255,0.72);
+      font-family: var(--font-body, 'Inter', system-ui, sans-serif);
+      padding: 4rem 2rem 2rem;
+      margin-top: auto;
+    }
+    #footer-inner {
+      max-width: 1280px;
+      margin: 0 auto;
+    }
+    #footer-top {
+      display: grid;
+      grid-template-columns: 1.6fr 1fr 1fr;
+      gap: 3rem;
+      padding-bottom: 3rem;
+      border-bottom: 1px solid rgba(255,255,255,0.1);
+    }
+    #footer-brand {}
+    #footer-brand-logo {
+      display: inline-block;
+      font-family: var(--font-display, 'Space Grotesk', system-ui, sans-serif);
+      font-size: 1.25rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      color: #ffffff;
+      text-decoration: none;
+      margin-bottom: 1rem;
+    }
+    #footer-brand-logo span.accent {
+      color: var(--brand-accent, #cd3e2d);
+    }
+    #footer-tagline {
+      font-size: 0.875rem;
+      line-height: 1.65;
+      color: rgba(255,255,255,0.55);
+      max-width: 28ch;
+      margin: 0 0 1.5rem 0;
+    }
+    #footer-contact-items {
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+    }
+    .footer-contact-line {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-size: 0.85rem;
+      color: rgba(255,255,255,0.6);
+    }
+    .footer-contact-line a {
+      color: rgba(255,255,255,0.6);
+      text-decoration: none;
+      transition: color 0.2s ease;
+    }
+    .footer-contact-line a:hover {
+      color: var(--brand-accent, #cd3e2d);
+    }
+    .footer-contact-line svg {
+      width: 14px;
+      height: 14px;
+      flex-shrink: 0;
+      opacity: 0.5;
+    }
+    .footer-col-heading {
+      font-family: var(--font-display, 'Space Grotesk', system-ui, sans-serif);
+      font-size: 0.75rem;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: #ffffff;
+      margin: 0 0 1.25rem 0;
+    }
+    .footer-nav-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 0.6rem;
+    }
+    .footer-nav-list li a {
+      font-size: 0.875rem;
+      color: rgba(255,255,255,0.6);
+      text-decoration: none;
+      transition: color 0.2s ease;
+      line-height: 1.4;
+    }
+    .footer-nav-list li a:hover {
+      color: var(--brand-accent, #cd3e2d);
+    }
+    #footer-bottom {
+      padding-top: 1.75rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+    #footer-copy {
+      font-size: 0.8rem;
+      color: rgba(255,255,255,0.35);
+      margin: 0;
+    }
+    #footer-accent-bar {
+      display: inline-block;
+      width: 20px;
+      height: 2px;
+      background: var(--brand-accent, #cd3e2d);
+      border-radius: 1px;
+      vertical-align: middle;
+      margin-right: 0.5rem;
+    }
+    @media (max-width: 860px) {
+      #footer-top {
+        grid-template-columns: 1fr 1fr;
+        gap: 2.5rem;
+      }
+      #footer-brand {
+        grid-column: 1 / -1;
+      }
+      #footer-tagline {
+        max-width: 44ch;
+      }
+    }
+    @media (max-width: 560px) {
+      #footer {
+        padding: 3rem 1.25rem 1.75rem;
+      }
+      #footer-top {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+      }
+      #footer-brand {
+        grid-column: auto;
+      }
+      #footer-bottom {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.75rem;
+      }
+    }
+  </style>
+
+  <div id="footer-inner">
+    <div id="footer-top">
+      <div id="footer-brand">
+        <a href="/" id="footer-brand-logo">MOTM<span class="accent">.</span>tech</a>
+        <p id="footer-tagline">Connecting global talent and commercial capability across emerging and frontier markets.</p>
+        <div id="footer-contact-items">
+          <div class="footer-contact-line">
+            <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+              <rect x="1.5" y="3.5" width="13" height="9" rx="1.5"/>
+              <polyline points="1.5,4 8,9 14.5,4"/>
+            </svg>
+            <a href="mailto:hello@motm.tech">hello@motm.tech</a>
+          </div>
+        </div>
+      </div>
+
+      <div>
+        <p class="footer-col-heading">Explore</p>
+        <ul class="footer-nav-list">
+          <li><a href="/">Home</a></li>
+          <li><a href="/services">Services</a></li>
+          <li><a href="/who-we-serve">Who We Serve</a></li>
+          <li><a href="/approach">Approach</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <p class="footer-col-heading">Company</p>
+        <ul class="footer-nav-list">
+          <li><a href="/regions">Regions</a></li>
+          <li><a href="/insights">Insights</a></li>
+          <li><a href="/contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div id="footer-bottom">
+      <p id="footer-copy">
+        <span id="footer-accent-bar" aria-hidden="true"></span>
+        &copy; <span id="footer-year"></span> MOTM.tech. All rights reserved.
+      </p>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      var yearEl = document.getElementById('footer-year');
+      if (yearEl) yearEl.textContent = new Date().getFullYear();
+    })();
+  </script>
+</footer>
+</body>
+</html>

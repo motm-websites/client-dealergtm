@@ -1,0 +1,1614 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<style>img,svg,video{max-width:100%;height:auto;display:block}</style>
+
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Regions &amp; Territories | DealerGTM</title>
+  <meta name="description" content="DealerGTM supports dealer and distributor network development across global priority territories, with particular depth in Middle East &amp; GCC and Asia Pacific. Speak to us about your channel brief." />
+  <meta property="og:title" content="Regions &amp; Territories | DealerGTM" />
+  <meta property="og:description" content="DealerGTM supports dealer and distributor network development across global priority territories, with particular depth in Middle East &amp; GCC and Asia Pacific." />
+  <meta property="og:type" content="website" />
+  <!-- DEPLOY STEP: set og:url and og:image to absolute live URL -->
+  <meta property="og:url" content="" />
+  <meta property="og:image" content="" />
+  <meta name="theme-color" content="#ffffff" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    /* ── TOKENS ───────────────────────────────────────────────── */
+    :root {
+      --brand-bg: #ffffff;
+      --brand-fg: #111111;
+      --brand-accent: #cd3e2d;
+      --brand-accent-2: #942d20;
+      --brand-fg-muted: #555555;
+      --brand-fg-subtle: #888888;
+      --brand-border: #e2e2e2;
+      --brand-surface: #f6f6f4;
+      --brand-surface-2: #eeede9;
+      --font-display: 'Space Grotesk', system-ui, sans-serif;
+      --font-body: 'Inter', system-ui, sans-serif;
+      --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+      --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+      --nav-h: 68px;
+    }
+
+    /* ── RESET & BASE ─────────────────────────────────────────── */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { overflow-x: hidden; scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+    body {
+      overflow-x: hidden;
+      background: var(--brand-bg);
+      color: var(--brand-fg);
+      font-family: var(--font-body);
+      font-size: 1rem;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    img, svg, video { max-width: 100%; height: auto; display: block; }
+    a { color: inherit; text-decoration: none; }
+    ul { list-style: none; }
+    button { cursor: pointer; border: none; background: none; font: inherit; }
+
+    /* ── SKIP LINK ────────────────────────────────────────────── */
+    .skip-link {
+      position: absolute; top: -999px; left: 1rem;
+      background: var(--brand-accent); color: #fff;
+      padding: 0.5rem 1rem; border-radius: 4px;
+      font-family: var(--font-body); font-size: 0.875rem;
+      z-index: 9999;
+      transition: top 0.2s;
+    }
+    .skip-link:focus { top: 1rem; }
+
+    /* ── MAIN ─────────────────────────────────────────────────── */
+    main { display: block; }
+
+    /* ── TYPOGRAPHY HELPERS ───────────────────────────────────── */
+    .section-kicker {
+      display: inline-block;
+      font-family: var(--font-body);
+      font-size: 0.75rem;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--brand-accent);
+      margin-bottom: 1rem;
+    }
+    .section-heading {
+      font-family: var(--font-display);
+      font-size: clamp(1.75rem, 3.5vw, 2.75rem);
+      font-weight: 700;
+      line-height: 1.18;
+      color: var(--brand-fg);
+      letter-spacing: -0.02em;
+    }
+    .section-lede {
+      font-family: var(--font-body);
+      font-size: 1.0625rem;
+      line-height: 1.72;
+      color: var(--brand-fg-muted);
+      max-width: 66ch;
+    }
+    .accent-word { color: var(--brand-accent); }
+
+    /* ── BUTTONS ──────────────────────────────────────────────── */
+    .btn-primary {
+      display: inline-flex; align-items: center; justify-content: center;
+      gap: 0.5rem;
+      background: var(--brand-accent);
+      color: #fff;
+      font-family: var(--font-body);
+      font-size: 0.9375rem;
+      font-weight: 600;
+      padding: 0.8125rem 1.75rem;
+      border-radius: 3px;
+      letter-spacing: 0.01em;
+      transition: background 0.22s var(--ease-out), transform 0.18s var(--ease-out), box-shadow 0.22s var(--ease-out);
+      text-shadow: none;
+      min-height: 44px;
+    }
+    .btn-primary:hover, .btn-primary:focus-visible {
+      background: var(--brand-accent-2);
+      transform: translateY(-1px);
+      box-shadow: 0 6px 20px rgba(205,62,45,0.28);
+    }
+    .btn-primary:focus-visible { outline: 2px solid var(--brand-accent); outline-offset: 3px; }
+    .btn-ghost {
+      display: inline-flex; align-items: center; justify-content: center;
+      gap: 0.5rem;
+      background: transparent;
+      color: var(--brand-fg);
+      font-family: var(--font-body);
+      font-size: 0.9375rem;
+      font-weight: 600;
+      padding: 0.8125rem 1.75rem;
+      border-radius: 3px;
+      border: 1.5px solid var(--brand-border);
+      letter-spacing: 0.01em;
+      transition: border-color 0.22s, color 0.22s, background 0.22s;
+      min-height: 44px;
+    }
+    .btn-ghost:hover, .btn-ghost:focus-visible {
+      border-color: var(--brand-accent);
+      color: var(--brand-accent);
+    }
+    .btn-ghost:focus-visible { outline: 2px solid var(--brand-accent); outline-offset: 3px; }
+
+    /* ── SECTION LAYOUT HELPERS ───────────────────────────────── */
+    .section-wrap {
+      width: min(100%, 1200px);
+      margin-inline: auto;
+      padding-inline: clamp(1.25rem, 5vw, 3rem);
+    }
+    .section-pad { padding-block: clamp(4rem, 8vw, 7rem); }
+    .section-pad-sm { padding-block: clamp(3rem, 6vw, 5rem); }
+
+    /* ── BACKGROUND ENVIRONMENT LAYER ────────────────────────── */
+    .env-layer {
+      position: fixed; inset: 0; pointer-events: none; z-index: 0;
+      background:
+        radial-gradient(ellipse 80% 60% at 10% 20%, rgba(205,62,45,0.03) 0%, transparent 70%),
+        radial-gradient(ellipse 60% 50% at 90% 80%, rgba(205,62,45,0.025) 0%, transparent 70%);
+      animation: envDrift 60s ease-in-out infinite alternate;
+    }
+    @keyframes envDrift {
+      0%   { opacity: 0.7; transform: scale(1); }
+      100% { opacity: 1;   transform: scale(1.04); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .env-layer { animation: none; }
+    }
+
+    /* ── HERO ─────────────────────────────────────────────────── */
+    .page-hero {
+      position: relative;
+      min-height: min(88vh, 700px);
+      display: flex; align-items: flex-end;
+      overflow: hidden;
+      background: var(--brand-fg);
+      padding-top: var(--nav-h);
+    }
+    .page-hero-bg {
+      position: absolute; inset: 0;
+      background-image: url('assets/hero-regions.jpg');
+      background-size: cover;
+      background-position: center 40%;
+      transform: scale(1.04);
+      animation: heroPan 22s ease-in-out infinite alternate;
+    }
+    @keyframes heroPan {
+      0%   { transform: scale(1.04) translateX(0); }
+      100% { transform: scale(1.08) translateX(-1.5%); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .page-hero-bg { animation: none; transform: scale(1); }
+    }
+    .page-hero-scrim {
+      position: absolute; inset: 0;
+      background: linear-gradient(
+        to top,
+        rgba(10,10,12,0.82) 0%,
+        rgba(10,10,12,0.55) 40%,
+        rgba(10,10,12,0.25) 75%,
+        rgba(10,10,12,0.08) 100%
+      );
+    }
+    .page-hero-content {
+      position: relative; z-index: 2;
+      width: 100%;
+      padding-bottom: clamp(3.5rem, 7vw, 5.5rem);
+    }
+    .page-hero-inner {
+      width: min(100%, 1200px);
+      margin-inline: auto;
+      padding-inline: clamp(1.25rem, 5vw, 3rem);
+    }
+    .page-hero-kicker {
+      display: inline-block;
+      font-family: var(--font-body);
+      font-size: 0.75rem;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--brand-accent);
+      margin-bottom: 1.125rem;
+      opacity: 0; transform: translateY(14px);
+      animation: fadeUp 0.7s 0.2s var(--ease-out) forwards;
+    }
+    .page-hero h1 {
+      font-family: var(--font-display);
+      font-size: clamp(2rem, 4.5vw, 3.625rem);
+      font-weight: 700;
+      line-height: 1.12;
+      letter-spacing: -0.025em;
+      color: #fff;
+      max-width: 18ch;
+      text-shadow: 0 2px 4px rgba(5,5,10,0.6), 0 6px 24px rgba(5,5,10,0.45);
+      margin-bottom: 1.25rem;
+      opacity: 0; transform: translateY(18px);
+      animation: fadeUp 0.8s 0.38s var(--ease-out) forwards;
+    }
+    .page-hero .hero-body {
+      font-family: var(--font-body);
+      font-size: clamp(0.9375rem, 1.6vw, 1.0625rem);
+      line-height: 1.72;
+      color: rgba(255,255,255,0.82);
+      max-width: 60ch;
+      text-shadow: 0 1px 3px rgba(5,5,10,0.7);
+      margin-bottom: 2rem;
+      opacity: 0; transform: translateY(14px);
+      animation: fadeUp 0.8s 0.54s var(--ease-out) forwards;
+    }
+    .page-hero-actions {
+      display: flex; flex-wrap: wrap; gap: 0.875rem;
+      opacity: 0; transform: translateY(12px);
+      animation: fadeUp 0.75s 0.7s var(--ease-out) forwards;
+    }
+
+    /* ── PAGE-LEVEL IN-PAGE NAV ───────────────────────────────── */
+    .page-subnav {
+      position: sticky; top: var(--nav-h); z-index: 90;
+      background: var(--brand-bg);
+      border-bottom: 1px solid var(--brand-border);
+      overflow-x: auto; overflow-y: hidden;
+      scrollbar-width: none;
+    }
+    .page-subnav::-webkit-scrollbar { display: none; }
+    .page-subnav-inner {
+      width: min(100%, 1200px);
+      margin-inline: auto;
+      padding-inline: clamp(1.25rem, 5vw, 3rem);
+      display: flex; gap: 0;
+    }
+    .page-subnav-link {
+      display: inline-flex; align-items: center;
+      padding: 0.875rem 1.125rem;
+      font-family: var(--font-body);
+      font-size: 0.8125rem;
+      font-weight: 500;
+      color: var(--brand-fg-muted);
+      white-space: nowrap;
+      border-bottom: 2px solid transparent;
+      transition: color 0.2s, border-color 0.2s;
+    }
+    .page-subnav-link:hover { color: var(--brand-fg); }
+    .page-subnav-link.active { color: var(--brand-accent); border-bottom-color: var(--brand-accent); }
+    @media (max-width: 600px) {
+      .page-subnav-link { padding: 0.75rem 0.875rem; font-size: 0.75rem; }
+    }
+
+    /* ── GLOBAL OVERVIEW / REGION GRID ───────────────────────── */
+    .regions-overview { background: var(--brand-surface); }
+    .regions-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr));
+      gap: 1.5rem;
+      margin-top: 2.5rem;
+    }
+    .region-card {
+      background: var(--brand-bg);
+      border: 1px solid var(--brand-border);
+      border-radius: 4px;
+      padding: 2rem 1.75rem;
+      position: relative;
+      overflow: hidden;
+      transition: box-shadow 0.25s var(--ease-out), transform 0.25s var(--ease-out), border-color 0.25s;
+      opacity: 0; transform: translateY(22px);
+    }
+    .region-card.in { opacity: 1; transform: translateY(0); }
+    .region-card:hover {
+      box-shadow: 0 8px 32px rgba(0,0,0,0.09);
+      transform: translateY(-3px);
+      border-color: rgba(205,62,45,0.25);
+    }
+    .region-card::before {
+      content: '';
+      position: absolute; top: 0; left: 0; right: 0;
+      height: 3px;
+      background: var(--brand-accent);
+      transform: scaleX(0); transform-origin: left;
+      transition: transform 0.32s var(--ease-out);
+    }
+    .region-card:hover::before { transform: scaleX(1); }
+    .region-card-title {
+      font-family: var(--font-display);
+      font-size: 1.1875rem;
+      font-weight: 700;
+      color: var(--brand-fg);
+      margin-bottom: 0.75rem;
+      letter-spacing: -0.01em;
+    }
+    .region-card-text {
+      font-family: var(--font-body);
+      font-size: 0.9375rem;
+      line-height: 1.68;
+      color: var(--brand-fg-muted);
+    }
+    .region-card-link {
+      display: inline-flex; align-items: center; gap: 0.4rem;
+      margin-top: 1.25rem;
+      font-family: var(--font-body);
+      font-size: 0.875rem;
+      font-weight: 600;
+      color: var(--brand-accent);
+      transition: gap 0.2s;
+    }
+    .region-card-link:hover { gap: 0.65rem; }
+    .region-card-link svg { flex-shrink: 0; }
+    @media (prefers-reduced-motion: reduce) {
+      .region-card { opacity: 1; transform: none; transition: none; }
+      .region-card::before { transition: none; }
+    }
+
+    /* ── REGION DETAIL SECTIONS ───────────────────────────────── */
+    .region-detail { position: relative; }
+    .region-detail-alt { background: var(--brand-surface); }
+    .split-band {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: clamp(2.5rem, 5vw, 5rem);
+      align-items: start;
+    }
+    .split-image-col { align-self: stretch; }
+    .split-image-col img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-radius: 4px;
+      display: block;
+      min-height: 320px;
+    }
+    .split-content-col { display: flex; flex-direction: column; gap: 1.25rem; }
+    .split-content-col .section-heading { margin-bottom: 0.25rem; }
+    .split-content-col p {
+      font-family: var(--font-body);
+      font-size: 0.9875rem;
+      line-height: 1.74;
+      color: var(--brand-fg-muted);
+      max-width: 62ch;
+    }
+    .split-content-col p + p { margin-top: 0.875rem; }
+
+    /* highlight callout */
+    .region-callout {
+      margin-top: 1.5rem;
+      background: linear-gradient(135deg, rgba(205,62,45,0.06), rgba(205,62,45,0.02));
+      border-left: 3px solid var(--brand-accent);
+      padding: 1.125rem 1.25rem;
+      border-radius: 0 4px 4px 0;
+      opacity: 0; transform: translateX(-12px);
+      transition: opacity 0.55s var(--ease-out), transform 0.55s var(--ease-out);
+    }
+    .region-callout.in { opacity: 1; transform: translateX(0); }
+    .region-callout p {
+      font-family: var(--font-body);
+      font-size: 0.9rem;
+      line-height: 1.66;
+      color: var(--brand-fg-muted);
+      max-width: none;
+      margin: 0;
+    }
+    .region-callout strong { color: var(--brand-fg); font-weight: 600; }
+    @media (max-width: 860px) {
+      .split-band { grid-template-columns: 1fr; }
+      .split-image-col img { min-height: 240px; max-height: 340px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .region-callout { opacity: 1; transform: none; transition: none; }
+    }
+
+    /* ── OTHER MARKETS ────────────────────────────────────────── */
+    .other-markets-section {
+      position: relative; overflow: hidden;
+    }
+    .other-markets-inner {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: clamp(2.5rem, 5vw, 5rem);
+      align-items: center;
+    }
+    .other-markets-image img {
+      width: 100%;
+      border-radius: 4px;
+      border: 1px solid var(--brand-border);
+    }
+    .other-markets-content p {
+      font-family: var(--font-body);
+      font-size: 0.9875rem;
+      line-height: 1.74;
+      color: var(--brand-fg-muted);
+      max-width: 62ch;
+    }
+    .other-markets-content p + p { margin-top: 0.875rem; }
+    .markets-tag-row {
+      display: flex; flex-wrap: wrap; gap: 0.5rem;
+      margin-top: 1.5rem;
+    }
+    .markets-tag {
+      display: inline-block;
+      font-family: var(--font-body);
+      font-size: 0.75rem;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--brand-fg-muted);
+      border: 1px solid var(--brand-border);
+      padding: 0.35rem 0.75rem;
+      border-radius: 2px;
+      background: var(--brand-bg);
+      transition: border-color 0.2s, color 0.2s;
+    }
+    .markets-tag:hover { border-color: var(--brand-accent); color: var(--brand-accent); }
+    @media (max-width: 760px) {
+      .other-markets-inner { grid-template-columns: 1fr; }
+    }
+
+    /* ── CTA BAND ─────────────────────────────────────────────── */
+    .cta-band {
+      background: var(--brand-fg);
+      position: relative; overflow: hidden;
+    }
+    .cta-band::before {
+      content: '';
+      position: absolute; inset: 0;
+      background: radial-gradient(ellipse 70% 80% at 15% 50%, rgba(205,62,45,0.14) 0%, transparent 65%);
+      pointer-events: none;
+    }
+    .cta-band-inner {
+      position: relative; z-index: 1;
+      display: flex; flex-direction: column; align-items: flex-start;
+      gap: 1.5rem;
+    }
+    .cta-band-inner .section-heading { color: #fff; max-width: 20ch; }
+    .cta-band-inner .section-lede { color: rgba(255,255,255,0.72); max-width: 58ch; }
+    .cta-band-actions { display: flex; flex-wrap: wrap; gap: 0.875rem; margin-top: 0.25rem; }
+
+    /* ── CONTACT SECTION / FORM ───────────────────────────────── */
+    .contact-section { background: var(--brand-surface); }
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.55fr;
+      gap: clamp(3rem, 6vw, 6rem);
+      align-items: start;
+    }
+    .contact-info-head {
+      font-family: var(--font-display);
+      font-size: clamp(1.375rem, 2.5vw, 1.875rem);
+      font-weight: 700;
+      color: var(--brand-fg);
+      letter-spacing: -0.015em;
+      margin-bottom: 1rem;
+    }
+    .contact-info-body {
+      font-family: var(--font-body);
+      font-size: 0.9375rem;
+      line-height: 1.68;
+      color: var(--brand-fg-muted);
+      margin-bottom: 1.75rem;
+      max-width: 38ch;
+    }
+    .contact-detail-list { display: flex; flex-direction: column; gap: 0.75rem; }
+    .contact-detail-item {
+      display: flex; align-items: center; gap: 0.75rem;
+      font-family: var(--font-body);
+      font-size: 0.9rem;
+      color: var(--brand-fg-muted);
+    }
+    .contact-detail-item a { color: var(--brand-accent); }
+    .contact-detail-item a:hover { text-decoration: underline; }
+    .contact-detail-icon {
+      width: 32px; height: 32px; flex-shrink: 0;
+      border-radius: 50%;
+      background: var(--brand-bg);
+      border: 1px solid var(--brand-border);
+      display: flex; align-items: center; justify-content: center;
+      color: var(--brand-accent);
+    }
+    /* FORM */
+    .contact-form-wrap {
+      background: var(--brand-bg);
+      border: 1px solid var(--brand-border);
+      border-radius: 4px;
+      padding: clamp(1.75rem, 4vw, 2.5rem);
+    }
+    .form-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1rem;
+    }
+    .form-group { display: flex; flex-direction: column; gap: 0.375rem; margin-bottom: 1rem; }
+    .form-group:last-of-type { margin-bottom: 0; }
+    .form-label {
+      font-family: var(--font-body);
+      font-size: 0.8125rem;
+      font-weight: 600;
+      color: var(--brand-fg);
+      letter-spacing: 0.01em;
+    }
+    .form-input, .form-textarea {
+      font-family: var(--font-body);
+      font-size: 0.9375rem;
+      color: var(--brand-fg);
+      background: var(--brand-bg);
+      border: 1.5px solid var(--brand-border);
+      border-radius: 3px;
+      padding: 0.6875rem 0.875rem;
+      transition: border-color 0.2s, box-shadow 0.2s;
+      width: 100%;
+      min-height: 44px;
+    }
+    .form-input::placeholder, .form-textarea::placeholder { color: var(--brand-fg-subtle); }
+    .form-input:focus, .form-textarea:focus {
+      outline: none;
+      border-color: var(--brand-accent);
+      box-shadow: 0 0 0 3px rgba(205,62,45,0.12);
+    }
+    .form-textarea { resize: vertical; min-height: 120px; }
+    .form-submit-row { margin-top: 1.25rem; }
+    .form-message {
+      margin-top: 1rem;
+      padding: 0.75rem 1rem;
+      border-radius: 3px;
+      font-family: var(--font-body);
+      font-size: 0.9rem;
+      display: none;
+    }
+    .form-message.success { background: #e8f5e9; color: #2e7d32; border: 1px solid #a5d6a7; }
+    .form-message.error { background: #fdecea; color: #b71c1c; border: 1px solid #ef9a9a; }
+    .form-message.visible { display: block; }
+    @media (max-width: 680px) {
+      .form-row { grid-template-columns: 1fr; }
+      .contact-grid { grid-template-columns: 1fr; }
+    }
+
+    /* ── ENTRANCE ANIMATION ───────────────────────────────────── */
+    @keyframes fadeUp {
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .reveal {
+      opacity: 0; transform: translateY(24px);
+      transition: opacity 0.65s var(--ease-out), transform 0.65s var(--ease-out);
+    }
+    .reveal.in { opacity: 1; transform: translateY(0); }
+    .reveal-delay-1 { transition-delay: 0.08s; }
+    .reveal-delay-2 { transition-delay: 0.17s; }
+    .reveal-delay-3 { transition-delay: 0.26s; }
+    @media (prefers-reduced-motion: reduce) {
+      .reveal, .region-card { opacity: 1; transform: none; transition: none; }
+    }
+
+    /* ── MARQUEE ──────────────────────────────────────────────── */
+    .marquee-strip {
+      border-top: 1px solid var(--brand-border);
+      border-bottom: 1px solid var(--brand-border);
+      background: var(--brand-bg);
+      overflow: hidden;
+      padding-block: 0.875rem;
+    }
+    .marquee-track {
+      display: flex; gap: 0;
+      animation: marqueeScroll 38s linear infinite;
+      will-change: transform;
+    }
+    @keyframes marqueeScroll {
+      0%   { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+    .marquee-item {
+      display: inline-flex; align-items: center; gap: 0.6rem;
+      white-space: nowrap;
+      padding-inline: 2rem;
+      font-family: var(--font-body);
+      font-size: 0.8125rem;
+      font-weight: 500;
+      letter-spacing: 0.04em;
+      color: var(--brand-fg-muted);
+      text-transform: uppercase;
+    }
+    .marquee-dot {
+      width: 4px; height: 4px; border-radius: 50%;
+      background: var(--brand-accent);
+      flex-shrink: 0;
+      opacity: 0.6;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .marquee-track { animation: none; }
+    }
+
+    /* ── DIVIDER ──────────────────────────────────────────────── */
+    .section-rule {
+      width: 48px; height: 3px;
+      background: var(--brand-accent);
+      border-radius: 2px;
+      margin-bottom: 1.5rem;
+    }
+
+    /* ── ACTIVE SECTION INDICATOR ─────────────────────────────── */
+    .stat-row {
+      display: flex; flex-wrap: wrap; gap: 2rem;
+      margin-top: 2rem; padding-top: 2rem;
+      border-top: 1px solid var(--brand-border);
+    }
+    .stat-item {}
+    .stat-number {
+      font-family: var(--font-display);
+      font-size: clamp(1.75rem, 3vw, 2.25rem);
+      font-weight: 700;
+      color: var(--brand-fg);
+      letter-spacing: -0.03em;
+      line-height: 1;
+    }
+    .stat-number span { color: var(--brand-accent); }
+    .stat-label {
+      font-family: var(--font-body);
+      font-size: 0.8125rem;
+      color: var(--brand-fg-subtle);
+      margin-top: 0.25rem;
+      text-transform: uppercase;
+      letter-spacing: 0.07em;
+    }
+  </style>
+<style id="split-band-fix">.split-band{align-items:stretch}.split-image-col img{height:100%;object-fit:cover}</style>
+</head>
+<body>
+<nav id="nav">
+  <style>
+    #nav {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 1000;
+      background: var(--brand-bg, #ffffff);
+      border-bottom: 1px solid transparent;
+      transition: border-color 0.3s ease, box-shadow 0.3s ease;
+      font-family: var(--font-body, 'Inter', system-ui, sans-serif);
+    }
+    #nav.scrolled {
+      border-color: rgba(17,17,17,0.08);
+      box-shadow: 0 2px 24px rgba(17,17,17,0.06);
+    }
+    #nav-inner {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 0 2rem;
+      height: 68px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 2rem;
+    }
+    #nav-logo {
+      text-decoration: none;
+      color: var(--brand-fg, #111111);
+      font-family: var(--font-display, 'Space Grotesk', system-ui, sans-serif);
+      font-size: 1.2rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      flex-shrink: 0;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+    #nav-logo span.accent {
+      color: var(--brand-accent, #cd3e2d);
+    }
+    #nav-links {
+      display: flex;
+      align-items: center;
+      gap: 0.25rem;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+    #nav-links > li {
+      position: relative;
+    }
+    #nav-links > li > a,
+    #nav-links > li > button {
+      display: flex;
+      align-items: center;
+      gap: 0.3rem;
+      padding: 0.45rem 0.75rem;
+      font-size: 0.875rem;
+      font-weight: 500;
+      color: var(--brand-fg, #111111);
+      text-decoration: none;
+      background: none;
+      border: none;
+      cursor: pointer;
+      border-radius: 6px;
+      transition: color 0.2s ease, background 0.2s ease;
+      white-space: nowrap;
+      font-family: var(--font-body, 'Inter', system-ui, sans-serif);
+      letter-spacing: 0.01em;
+    }
+    #nav-links > li > a:hover,
+    #nav-links > li > button:hover {
+      color: var(--brand-accent, #cd3e2d);
+      background: rgba(205,62,45,0.06);
+    }
+    #nav-links > li > a.active,
+    #nav-links > li > button.active {
+      color: var(--brand-accent, #cd3e2d);
+    }
+    .nav-chevron {
+      width: 12px;
+      height: 12px;
+      flex-shrink: 0;
+      transition: transform 0.2s ease;
+    }
+    #nav-links > li.open > button .nav-chevron {
+      transform: rotate(180deg);
+    }
+    .nav-dropdown {
+      position: absolute;
+      top: calc(100% + 8px);
+      left: 50%;
+      transform: translateX(-50%);
+      min-width: 200px;
+      background: var(--brand-bg, #ffffff);
+      border: 1px solid rgba(17,17,17,0.08);
+      border-radius: 10px;
+      box-shadow: 0 8px 32px rgba(17,17,17,0.1), 0 2px 8px rgba(17,17,17,0.06);
+      padding: 0.4rem;
+      list-style: none;
+      margin: 0;
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+      transition: opacity 0.18s ease, visibility 0.18s ease, transform 0.18s ease;
+      transform: translateX(-50%) translateY(-4px);
+    }
+    #nav-links > li.open .nav-dropdown {
+      opacity: 1;
+      visibility: visible;
+      pointer-events: auto;
+      transform: translateX(-50%) translateY(0);
+    }
+    .nav-dropdown li a {
+      display: block;
+      padding: 0.5rem 0.85rem;
+      font-size: 0.85rem;
+      font-weight: 500;
+      color: var(--brand-fg, #111111);
+      text-decoration: none;
+      border-radius: 6px;
+      transition: color 0.15s ease, background 0.15s ease;
+      font-family: var(--font-body, 'Inter', system-ui, sans-serif);
+    }
+    .nav-dropdown li a:hover {
+      color: var(--brand-accent, #cd3e2d);
+      background: rgba(205,62,45,0.06);
+    }
+    #nav-cta {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      flex-shrink: 0;
+    }
+    #nav-cta-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0.5rem 1.25rem;
+      background: var(--brand-accent, #cd3e2d);
+      color: #ffffff;
+      font-family: var(--font-body, 'Inter', system-ui, sans-serif);
+      font-size: 0.875rem;
+      font-weight: 600;
+      text-decoration: none;
+      border-radius: 6px;
+      letter-spacing: 0.01em;
+      transition: background 0.2s ease, transform 0.15s ease;
+      white-space: nowrap;
+    }
+    #nav-cta-btn:hover {
+      background: var(--brand-accent-2, #942d20);
+      transform: translateY(-1px);
+    }
+    #nav-hamburger {
+      display: none;
+      align-items: center;
+      justify-content: center;
+      width: 40px;
+      height: 40px;
+      background: none;
+      border: none;
+      cursor: pointer;
+      padding: 0;
+      border-radius: 6px;
+      transition: background 0.2s ease;
+    }
+    #nav-hamburger:hover {
+      background: rgba(17,17,17,0.06);
+    }
+    #nav-hamburger svg {
+      width: 22px;
+      height: 22px;
+      color: var(--brand-fg, #111111);
+    }
+    #nav-hamburger .bar {
+      transition: opacity 0.2s, transform 0.2s;
+      transform-origin: center;
+    }
+    #nav.mobile-open #nav-hamburger .bar-1 {
+      transform: rotate(45deg) translate(4.5px, 4.5px);
+    }
+    #nav.mobile-open #nav-hamburger .bar-2 {
+      opacity: 0;
+    }
+    #nav.mobile-open #nav-hamburger .bar-3 {
+      transform: rotate(-45deg) translate(4.5px, -4.5px);
+    }
+    #nav-mobile-panel {
+      display: none;
+      position: absolute;
+      top: 100%;
+      left: 0;
+      right: 0;
+      background: var(--brand-bg, #ffffff);
+      border-top: 1px solid rgba(17,17,17,0.08);
+      box-shadow: 0 8px 32px rgba(17,17,17,0.1);
+      padding: 1rem 2rem 1.5rem;
+      max-height: calc(100vh - 68px);
+      overflow-y: auto;
+    }
+    #nav.mobile-open #nav-mobile-panel {
+      display: block;
+    }
+    .mobile-nav-links {
+      list-style: none;
+      margin: 0 0 1.25rem 0;
+      padding: 0;
+    }
+    .mobile-nav-links > li > a,
+    .mobile-nav-links > li > button {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      width: 100%;
+      padding: 0.7rem 0;
+      font-size: 1rem;
+      font-weight: 500;
+      color: var(--brand-fg, #111111);
+      text-decoration: none;
+      background: none;
+      border: none;
+      border-bottom: 1px solid rgba(17,17,17,0.06);
+      cursor: pointer;
+      font-family: var(--font-body, 'Inter', system-ui, sans-serif);
+      transition: color 0.15s ease;
+    }
+    .mobile-nav-links > li > a:hover,
+    .mobile-nav-links > li > button:hover {
+      color: var(--brand-accent, #cd3e2d);
+    }
+    .mobile-nav-links > li > a.active {
+      color: var(--brand-accent, #cd3e2d);
+    }
+    .mobile-submenu {
+      list-style: none;
+      margin: 0;
+      padding: 0 0 0 1rem;
+      display: none;
+    }
+    .mobile-nav-links > li.open .mobile-submenu {
+      display: block;
+    }
+    .mobile-submenu li a {
+      display: block;
+      padding: 0.55rem 0;
+      font-size: 0.9rem;
+      color: rgba(17,17,17,0.65);
+      text-decoration: none;
+      border-bottom: 1px solid rgba(17,17,17,0.04);
+      font-family: var(--font-body, 'Inter', system-ui, sans-serif);
+      transition: color 0.15s ease;
+    }
+    .mobile-submenu li a:hover {
+      color: var(--brand-accent, #cd3e2d);
+    }
+    #nav-mobile-cta {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      padding: 0.75rem 1.5rem;
+      background: var(--brand-accent, #cd3e2d);
+      color: #ffffff;
+      font-family: var(--font-body, 'Inter', system-ui, sans-serif);
+      font-size: 0.95rem;
+      font-weight: 600;
+      text-decoration: none;
+      border-radius: 6px;
+      text-align: center;
+      transition: background 0.2s ease;
+    }
+    #nav-mobile-cta:hover {
+      background: var(--brand-accent-2, #942d20);
+    }
+    @media (max-width: 900px) {
+      #nav-links,
+      #nav-cta {
+        display: none;
+      }
+      #nav-hamburger {
+        display: flex;
+      }
+    }
+    @media (max-width: 480px) {
+      #nav-inner {
+        padding: 0 1.25rem;
+      }
+    }
+  </style>
+
+  <div id="nav-inner">
+    <a href="/" id="nav-logo">
+      MOTM<span class="accent">.</span>tech
+    </a>
+
+    <ul id="nav-links">
+      <li>
+        <a href="/services">Services</a>
+      </li>
+      <li>
+        <a href="/who-we-serve">Who We Serve</a>
+      </li>
+      <li>
+        <a href="/approach">Approach</a>
+      </li>
+      <li>
+        <a href="/regions">Regions</a>
+      </li>
+      <li>
+        <a href="/insights">Insights</a>
+      </li>
+    </ul>
+
+    <div id="nav-cta">
+      <a href="/contact" id="nav-cta-btn">Get in Touch</a>
+    </div>
+
+    <button id="nav-hamburger" aria-label="Open navigation menu" aria-expanded="false" aria-controls="nav-mobile-panel">
+      <svg viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+        <line class="bar bar-1" x1="2" y1="5.5" x2="20" y2="5.5"/>
+        <line class="bar bar-2" x1="2" y1="11" x2="20" y2="11"/>
+        <line class="bar bar-3" x1="2" y1="16.5" x2="20" y2="16.5"/>
+      </svg>
+    </button>
+  </div>
+
+  <div id="nav-mobile-panel" role="navigation" aria-label="Mobile navigation">
+    <ul class="mobile-nav-links">
+      <li><a href="/services">Services</a></li>
+      <li><a href="/who-we-serve">Who We Serve</a></li>
+      <li><a href="/approach">Approach</a></li>
+      <li><a href="/regions">Regions</a></li>
+      <li><a href="/insights">Insights</a></li>
+    </ul>
+    <a href="/contact" id="nav-mobile-cta">Get in Touch</a>
+  </div>
+
+  <script>
+    (function () {
+      var nav = document.getElementById('nav');
+      var hamburger = document.getElementById('nav-hamburger');
+      var mobilePanel = document.getElementById('nav-mobile-panel');
+
+      // Scroll shadow
+      function onScroll() {
+        if (window.scrollY > 12) {
+          nav.classList.add('scrolled');
+        } else {
+          nav.classList.remove('scrolled');
+        }
+      }
+      window.addEventListener('scroll', onScroll, { passive: true });
+      onScroll();
+
+      // Hamburger toggle
+      hamburger.addEventListener('click', function () {
+        var isOpen = nav.classList.toggle('mobile-open');
+        hamburger.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+      });
+
+      // Close mobile panel on outside click
+      document.addEventListener('click', function (e) {
+        if (!nav.contains(e.target)) {
+          nav.classList.remove('mobile-open');
+          hamburger.setAttribute('aria-expanded', 'false');
+        }
+      });
+
+      // Active state via pathname
+      var path = window.location.pathname.replace(/\/$/, '') || '/';
+      var allLinks = nav.querySelectorAll('a[href]');
+      allLinks.forEach(function (a) {
+        var href = a.getAttribute('href').replace(/\/$/, '') || '/';
+        if (href === path) {
+          a.classList.add('active');
+        }
+      });
+    })();
+  </script>
+</nav>
+
+  <a href="#main" class="skip-link">Skip to main content</a>
+  <div class="env-layer" aria-hidden="true"></div>
+
+  <main id="main" tabindex="-1">
+
+    <!-- ═══ HERO ═══════════════════════════════════════════════ -->
+    <section class="page-hero" id="regions-hero" aria-labelledby="hero-h1">
+      <div class="page-hero-bg" aria-hidden="true"></div>
+      <div class="page-hero-scrim" aria-hidden="true"></div>
+      <div class="page-hero-content">
+        <div class="page-hero-inner">
+          <span class="page-hero-kicker">Regions &amp; Territories</span>
+          <h1 id="hero-h1">Global Channel Development, <span class="accent-word">with Regional Depth</span> Where It Matters</h1>
+          <p class="hero-body">Building a dealer or distributor network in an international market requires more than a contact list. It requires knowing how partner relationships work in that territory, what a credible candidate profile looks like locally, and where the real commercial opportunity sits before a search even begins.</p>
+          <div class="page-hero-actions">
+            <a href="#regions-cta" class="btn-primary">Discuss Your Territory</a>
+            <a href="#regions-global-overview" class="btn-ghost" style="color:#fff;border-color:rgba(255,255,255,0.3);">See Our Regions</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══ MARQUEE ════════════════════════════════════════════ -->
+    <div class="marquee-strip" aria-hidden="true">
+      <div class="marquee-track">
+        <!-- first set -->
+        <span class="marquee-item"><span class="marquee-dot"></span>Middle East &amp; GCC</span>
+        <span class="marquee-item"><span class="marquee-dot"></span>Asia Pacific</span>
+        <span class="marquee-item"><span class="marquee-dot"></span>South-East Asia</span>
+        <span class="marquee-item"><span class="marquee-dot"></span>Gulf Cooperation Council</span>
+        <span class="marquee-item"><span class="marquee-dot"></span>Sub-Saharan Africa</span>
+        <span class="marquee-item"><span class="marquee-dot"></span>Europe</span>
+        <span class="marquee-item"><span class="marquee-dot"></span>North Asia</span>
+        <span class="marquee-item"><span class="marquee-dot"></span>South Asia</span>
+        <span class="marquee-item"><span class="marquee-dot"></span>Americas</span>
+        <span class="marquee-item"><span class="marquee-dot"></span>Global Mandates</span>
+        <!-- duplicate for seamless loop -->
+        <span class="marquee-item"><span class="marquee-dot"></span>Middle East &amp; GCC</span>
+        <span class="marquee-item"><span class="marquee-dot"></span>Asia Pacific</span>
+        <span class="marquee-item"><span class="marquee-dot"></span>South-East Asia</span>
+        <span class="marquee-item"><span class="marquee-dot"></span>Gulf Cooperation Council</span>
+        <span class="marquee-item"><span class="marquee-dot"></span>Sub-Saharan Africa</span>
+        <span class="marquee-item"><span class="marquee-dot"></span>Europe</span>
+        <span class="marquee-item"><span class="marquee-dot"></span>North Asia</span>
+        <span class="marquee-item"><span class="marquee-dot"></span>South Asia</span>
+        <span class="marquee-item"><span class="marquee-dot"></span>Americas</span>
+        <span class="marquee-item"><span class="marquee-dot"></span>Global Mandates</span>
+      </div>
+    </div>
+
+    <!-- ═══ PAGE SUBNAV ════════════════════════════════════════ -->
+    <nav class="page-subnav" aria-label="Page sections">
+      <div class="page-subnav-inner">
+        <a href="#regions-global-overview" class="page-subnav-link" data-section="regions-global-overview">Global Scope</a>
+        <a href="#regions-middle-east-gcc" class="page-subnav-link" data-section="regions-middle-east-gcc">Middle East &amp; GCC</a>
+        <a href="#regions-asia-pacific" class="page-subnav-link" data-section="regions-asia-pacific">Asia Pacific</a>
+        <a href="#regions-other-markets" class="page-subnav-link" data-section="regions-other-markets">Other Markets</a>
+        <a href="#regions-cta" class="page-subnav-link" data-section="regions-cta">Discuss Your Territory</a>
+      </div>
+    </nav>
+
+    <!-- ═══ GLOBAL OVERVIEW ════════════════════════════════════ -->
+    <section class="regions-overview section-pad" id="regions-global-overview" aria-labelledby="overview-h2">
+      <div class="section-wrap">
+        <div class="reveal">
+          <span class="section-kicker">Global Scope</span>
+          <div class="section-rule"></div>
+          <h2 class="section-heading" id="overview-h2">Priority Territories We Support</h2>
+        </div>
+        <p class="section-lede reveal reveal-delay-1" style="margin-top:1rem;">
+          Manufacturers engaging DealerGTM bring us mandates across a wide range of international markets. Our channel-development process is consistent across geographies — the same structured partner profiling, sourcing, screening, and evaluation framework applies regardless of territory — while our regional expertise ensures the outputs are grounded in how each market actually operates.
+        </p>
+        <div class="regions-grid">
+          <div class="region-card" style="transition-delay:0.06s;">
+            <div class="region-card-title">Middle East &amp; GCC</div>
+            <p class="region-card-text">Gulf Cooperation Council markets and the broader Middle East region, including markets where exclusive dealership structures, relationship-led procurement, and territory concentration are defining features of how distribution works.</p>
+            <a href="#regions-middle-east-gcc" class="region-card-link">
+              Explore this region
+              <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M3 7h8M7.5 4l3.5 3-3.5 3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </div>
+          <div class="region-card" style="transition-delay:0.14s;">
+            <div class="region-card-title">Asia Pacific</div>
+            <p class="region-card-text">APAC markets spanning South-East Asia, East Asia, South Asia, and the Pacific — characterised by significant variation in market maturity, partner type, regulatory context, and route-to-market conventions across individual countries.</p>
+            <a href="#regions-asia-pacific" class="region-card-link">
+              Explore this region
+              <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M3 7h8M7.5 4l3.5 3-3.5 3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </div>
+          <div class="region-card" style="transition-delay:0.22s;">
+            <div class="region-card-title">Other International Markets</div>
+            <p class="region-card-text">DealerGTM operates beyond its two named regional specialisms. Manufacturers targeting territories in Europe, Africa, the Americas, or other markets can engage us with their channel brief.</p>
+            <a href="#regions-other-markets" class="region-card-link">
+              Learn more
+              <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M3 7h8M7.5 4l3.5 3-3.5 3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </div>
+        </div>
+        <div class="stat-row reveal" style="margin-top:3rem;">
+          <div class="stat-item">
+            <div class="stat-number"><span>2</span></div>
+            <div class="stat-label">Named regional specialisms</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-number"><span>Global</span></div>
+            <div class="stat-label">Mandate scope</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-number">1 <span>framework</span></div>
+            <div class="stat-label">Applied across all territories</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══ MIDDLE EAST & GCC ══════════════════════════════════ -->
+    <section class="region-detail section-pad" id="regions-middle-east-gcc" aria-labelledby="me-h2">
+      <div class="section-wrap">
+        <div class="split-band">
+          <div class="split-image-col reveal">
+            <img src="assets/middle-east-gcc.jpg" alt="Modern Gulf city commercial district at golden hour showing geometric facades and wide boulevard" loading="lazy" />
+          </div>
+          <div class="split-content-col">
+            <div class="reveal">
+              <span class="section-kicker">Middle East &amp; GCC</span>
+              <div class="section-rule"></div>
+              <h2 class="section-heading" id="me-h2">Channel Development in a <span class="accent-word">Relationship-Intensive</span> Market</h2>
+            </div>
+            <div class="reveal reveal-delay-1">
+              <p>The Gulf Cooperation Council and the wider Middle East present a distinct set of channel dynamics that do not respond well to generic partner-sourcing approaches. Distribution relationships in this region are frequently exclusive or semi-exclusive by convention. Partner credibility is established through local reputation and existing relationships as much as through formal credentials.</p>
+              <p>Territory boundaries can be narrower than they appear on a map, and the gap between a candidate's stated coverage and their actual commercial reach is often significant.</p>
+              <p>DealerGTM's regional expertise in Middle East &amp; GCC means we approach partner searches in this territory with an understanding of those dynamics built into the process from the start. We build partner profiles that reflect how business is actually done in these markets — factoring in relevant local considerations when defining what a credible candidate looks like, and screening against those criteria rather than relying on directory-based sourcing that returns unqualified or misaligned names.</p>
+              <p>Our due diligence process in this region surfaces risks that are easy to miss in a standard sales conversation: overstated customer coverage, undisclosed portfolio conflicts with competing manufacturers, weak service or aftersales resourcing, and financial positions that may affect a partner's ability to carry inventory or invest in market development.</p>
+            </div>
+            <div class="region-callout reveal reveal-delay-2">
+              <p><strong>For manufacturers appointing a dealer or distributor in the Middle East &amp; GCC for the first time, or replacing one that has underperformed</strong>, regional depth in the search and evaluation process is not a minor advantage. It is often the difference between an appointment that generates genuine pipeline and one that consumes management time without results.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══ ASIA PACIFIC ═══════════════════════════════════════ -->
+    <section class="region-detail region-detail-alt section-pad" id="regions-asia-pacific" aria-labelledby="apac-h2">
+      <div class="section-wrap">
+        <div class="split-band" style="direction:ltr;">
+          <div class="split-content-col" style="order:1;">
+            <div class="reveal">
+              <span class="section-kicker">Asia Pacific</span>
+              <div class="section-rule"></div>
+              <h2 class="section-heading" id="apac-h2">Channel Development Across a <span class="accent-word">Diverse and Complex</span> Region</h2>
+            </div>
+            <div class="reveal reveal-delay-1">
+              <p>Asia Pacific is not a single market. A manufacturer expanding distribution into South-East Asia, entering a North Asian market for the first time, or consolidating a fragmented partner network across the broader APAC region faces a different set of channel conditions in each country — and in some cases, in each sub-territory within a country.</p>
+              <p>The variation across APAC is significant: market maturity differs materially between developed and emerging economies in the region; partner conventions range from direct dealer relationships to multi-tier distributor structures; the balance between technical capability and commercial coverage varies by product category; and what constitutes a credible partner profile in one APAC market may be a poor fit in another.</p>
+              <p>DealerGTM's regional expertise in Asia Pacific is applied at the point where it produces the most value: defining the partner profile for the specific country or territory before sourcing begins. A search brief that works for one APAC market does not transfer automatically to another. We build criteria that reflect the actual partner landscape in the target territory, source against those criteria directly, and produce shortlists that are grounded in local commercial reality rather than regional generalisations.</p>
+            </div>
+            <div class="region-callout reveal reveal-delay-2">
+              <p><strong>For manufacturers expanding an existing APAC distribution footprint into adjacent territories, or appointing multiple partners simultaneously across the region</strong>, our repeatable activation process ensures consistency of onboarding and early commercial engagement — reducing the risk that new partners stall between signing and generating meaningful pipeline.</p>
+            </div>
+          </div>
+          <div class="split-image-col reveal" style="order:2;">
+            <img src="assets/asia-pacific.jpg" alt="Elevated view of a modern Asian city port district at dusk showing layered urban infrastructure and container terminals" loading="lazy" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══ OTHER MARKETS ══════════════════════════════════════ -->
+    <section class="other-markets-section section-pad" id="regions-other-markets" aria-labelledby="other-h2">
+      <div class="section-wrap">
+        <div class="other-markets-inner">
+          <div class="other-markets-image reveal">
+            <img src="assets/other-markets.jpg" alt="Top-down view of a world map on a grey desk with drafting instruments suggesting global planning scope" loading="lazy" />
+          </div>
+          <div class="other-markets-content">
+            <div class="reveal">
+              <span class="section-kicker">Other Markets</span>
+              <div class="section-rule"></div>
+              <h2 class="section-heading" id="other-h2">Global Scope <span class="accent-word">Beyond Named Specialisms</span></h2>
+            </div>
+            <div class="reveal reveal-delay-1">
+              <p>DealerGTM's two named regional specialisms reflect where our expertise is deepest. They are not a boundary on where we operate.</p>
+              <p>Manufacturers and industrial companies targeting territories outside the Middle East &amp; GCC and Asia Pacific — including markets in Europe, Sub-Saharan Africa, North Africa, the Americas, or elsewhere — can bring us their channel brief. Our structured approach to distributor identification, partner due diligence, territory mapping, and channel onboarding is built to apply across geographies, not just to a fixed list of markets.</p>
+              <p>The starting point for any engagement is understanding the specific territory, the product or product category, the target partner profile, and what a successful appointment would actually deliver commercially. If your priority market is not one of our named regions, that is not a reason to hesitate. Bring us the brief and we will tell you directly whether and how we can support it.</p>
+            </div>
+            <div class="markets-tag-row reveal reveal-delay-2">
+              <span class="markets-tag">Europe</span>
+              <span class="markets-tag">Sub-Saharan Africa</span>
+              <span class="markets-tag">North Africa</span>
+              <span class="markets-tag">Americas</span>
+              <span class="markets-tag">Other Markets</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══ CTA BAND ═══════════════════════════════════════════ -->
+    <section class="cta-band section-pad-sm" id="regions-cta" aria-labelledby="cta-h2">
+      <div class="section-wrap">
+        <div class="cta-band-inner reveal">
+          <span class="section-kicker" style="color:rgba(255,255,255,0.55);">Discuss Your Territory</span>
+          <h2 class="section-heading" id="cta-h2" style="color:#fff;">Have a Specific Territory in Mind?</h2>
+          <p class="section-lede">Tell us the market, the product category, and what you are trying to build. DealerGTM works from a channel brief — the more specific you can be about your target territory and partner requirements, the faster we can tell you what a structured search and appointment process would look like for your situation.</p>
+          <div class="cta-band-actions">
+            <a href="#contact-form" class="btn-primary">Discuss Your Channel Brief</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══ CONTACT FORM ═══════════════════════════════════════ -->
+    <section class="contact-section section-pad" id="contact-form" aria-labelledby="contact-h2">
+      <div class="section-wrap">
+        <div class="contact-grid">
+          <div class="reveal">
+            <span class="section-kicker">Get in Touch</span>
+            <div class="section-rule"></div>
+            <h2 class="contact-info-head" id="contact-h2">Start the Conversation</h2>
+            <p class="contact-info-body">Send us a brief summary of your target territory, your product category, and what you need from a channel-development partner. We will respond directly.</p>
+            <div class="contact-detail-list">
+              <div class="contact-detail-item">
+                <span class="contact-detail-icon" aria-hidden="true">
+                  <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M1.75 3.5h10.5c.414 0 .75.336.75.75v5.5a.75.75 0 01-.75.75H1.75A.75.75 0 011 9.75v-5.5c0-.414.336-.75.75-.75z" stroke="currentColor" stroke-width="1.25"/><path d="M1 4l6 4 6-4" stroke="currentColor" stroke-width="1.25" stroke-linecap="round"/></svg>
+                </span>
+                <a href="mailto:hello@motm.tech">hello@motm.tech</a>
+              </div>
+            </div>
+          </div>
+          <div class="reveal reveal-delay-1">
+            <div class="contact-form-wrap">
+              <form id="contact-form-el" novalidate>
+                <div class="form-row">
+                  <div class="form-group">
+                    <label class="form-label" for="f-name">Name</label>
+                    <input class="form-input" type="text" id="f-name" name="name" placeholder="Your name" autocomplete="name" required />
+                  </div>
+                  <div class="form-group">
+                    <label class="form-label" for="f-email">Email</label>
+                    <input class="form-input" type="email" id="f-email" name="email" placeholder="you@company.com" autocomplete="email" required />
+                  </div>
+                </div>
+                <div class="form-row">
+                  <div class="form-group">
+                    <label class="form-label" for="f-phone">Phone</label>
+                    <input class="form-input" type="tel" id="f-phone" name="phone" placeholder="Optional" autocomplete="tel" />
+                  </div>
+                  <div class="form-group">
+                    <label class="form-label" for="f-company">Company</label>
+                    <input class="form-input" type="text" id="f-company" name="company" placeholder="Your company" autocomplete="organization" />
+                  </div>
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="f-message">Message</label>
+                  <textarea class="form-textarea" id="f-message" name="message" placeholder="Tell us your target territory, product category, and what you're trying to build..." required></textarea>
+                </div>
+                <div class="form-submit-row">
+                  <button type="submit" class="btn-primary" style="width:100%;">Send Your Brief</button>
+                </div>
+                <div class="form-message" id="form-msg" role="alert" aria-live="polite"></div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <script>
+    const PROJECT_ID = "dealergtm";
+
+    /* ── INTERSECTION OBSERVER (reveals & cards) ──────────────── */
+    const observerCfg = { threshold: 0.12, rootMargin: '0px 0px -40px 0px' };
+    const revealObs = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('in');
+          revealObs.unobserve(entry.target);
+        }
+      });
+    }, observerCfg);
+
+    document.querySelectorAll('.reveal, .region-card, .region-callout').forEach(el => {
+      revealObs.observe(el);
+    });
+
+    /* ── PAGE SUBNAV ACTIVE STATE ─────────────────────────────── */
+    const subnavLinks = document.querySelectorAll('.page-subnav-link');
+    const sectionIds = Array.from(subnavLinks).map(l => l.dataset.section).filter(Boolean);
+    const sections = sectionIds.map(id => document.getElementById(id)).filter(Boolean);
+
+    let activeSection = null;
+    const sectionObs = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          const id = entry.target.id;
+          subnavLinks.forEach(l => {
+            l.classList.toggle('active', l.dataset.section === id);
+          });
+        }
+      });
+    }, { rootMargin: '-30% 0px -60% 0px', threshold: 0 });
+
+    sections.forEach(s => sectionObs.observe(s));
+
+    /* ── CONTACT FORM SUBMISSION ──────────────────────────────── */
+    const formEl = document.getElementById('contact-form-el');
+    const msgEl  = document.getElementById('form-msg');
+
+    function showMsg(text, type) {
+      msgEl.textContent = text;
+      msgEl.className = 'form-message visible ' + type;
+    }
+
+    formEl.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const data = Object.fromEntries(new FormData(formEl));
+      const btn = formEl.querySelector('button[type="submit"]');
+      btn.disabled = true;
+      btn.textContent = 'Sending...';
+      try {
+        const res = await fetch('https://studio.b2botix.ai/api/leads', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            projectId: PROJECT_ID,
+            name: data.name || '',
+            email: data.email || '',
+            phone: data.phone || '',
+            company: data.company || '',
+            message: data.message || ''
+          })
+        });
+        if (res.ok) {
+          showMsg('Thank you — your brief has been received. We will be in touch shortly.', 'success');
+          formEl.reset();
+        } else {
+          let errText = 'Something went wrong. Please try again or email us directly.';
+          try { const j = await res.json(); if (j.error) errText = j.error; } catch (_) {}
+          showMsg(errText, 'error');
+        }
+      } catch (err) {
+        showMsg('Unable to send at the moment. Please email hello@motm.tech directly.', 'error');
+      } finally {
+        btn.disabled = false;
+        btn.textContent = 'Send Your Brief';
+      }
+    });
+
+    /* ── PAUSE ANIMATIONS ON HIDDEN TAB ──────────────────────── */
+    document.addEventListener('visibilitychange', () => {
+      document.body.classList.toggle('paused', document.hidden);
+    });
+
+    /* ── REDUCED MOTION: skip entrance animations ─────────────── */
+    if (matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      document.querySelectorAll('.reveal, .region-card, .region-callout').forEach(el => {
+        el.classList.add('in');
+      });
+    }
+  </script>
+
+  <style>
+    body.paused *,
+    body.paused *::before,
+    body.paused *::after {
+      animation-play-state: paused !important;
+    }
+  </style>
+<footer id="footer">
+  <style>
+    #footer {
+      background: var(--brand-fg, #111111);
+      color: rgba(255,255,255,0.72);
+      font-family: var(--font-body, 'Inter', system-ui, sans-serif);
+      padding: 4rem 2rem 2rem;
+      margin-top: auto;
+    }
+    #footer-inner {
+      max-width: 1280px;
+      margin: 0 auto;
+    }
+    #footer-top {
+      display: grid;
+      grid-template-columns: 1.6fr 1fr 1fr;
+      gap: 3rem;
+      padding-bottom: 3rem;
+      border-bottom: 1px solid rgba(255,255,255,0.1);
+    }
+    #footer-brand {}
+    #footer-brand-logo {
+      display: inline-block;
+      font-family: var(--font-display, 'Space Grotesk', system-ui, sans-serif);
+      font-size: 1.25rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      color: #ffffff;
+      text-decoration: none;
+      margin-bottom: 1rem;
+    }
+    #footer-brand-logo span.accent {
+      color: var(--brand-accent, #cd3e2d);
+    }
+    #footer-tagline {
+      font-size: 0.875rem;
+      line-height: 1.65;
+      color: rgba(255,255,255,0.55);
+      max-width: 28ch;
+      margin: 0 0 1.5rem 0;
+    }
+    #footer-contact-items {
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+    }
+    .footer-contact-line {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-size: 0.85rem;
+      color: rgba(255,255,255,0.6);
+    }
+    .footer-contact-line a {
+      color: rgba(255,255,255,0.6);
+      text-decoration: none;
+      transition: color 0.2s ease;
+    }
+    .footer-contact-line a:hover {
+      color: var(--brand-accent, #cd3e2d);
+    }
+    .footer-contact-line svg {
+      width: 14px;
+      height: 14px;
+      flex-shrink: 0;
+      opacity: 0.5;
+    }
+    .footer-col-heading {
+      font-family: var(--font-display, 'Space Grotesk', system-ui, sans-serif);
+      font-size: 0.75rem;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: #ffffff;
+      margin: 0 0 1.25rem 0;
+    }
+    .footer-nav-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 0.6rem;
+    }
+    .footer-nav-list li a {
+      font-size: 0.875rem;
+      color: rgba(255,255,255,0.6);
+      text-decoration: none;
+      transition: color 0.2s ease;
+      line-height: 1.4;
+    }
+    .footer-nav-list li a:hover {
+      color: var(--brand-accent, #cd3e2d);
+    }
+    #footer-bottom {
+      padding-top: 1.75rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+    #footer-copy {
+      font-size: 0.8rem;
+      color: rgba(255,255,255,0.35);
+      margin: 0;
+    }
+    #footer-accent-bar {
+      display: inline-block;
+      width: 20px;
+      height: 2px;
+      background: var(--brand-accent, #cd3e2d);
+      border-radius: 1px;
+      vertical-align: middle;
+      margin-right: 0.5rem;
+    }
+    @media (max-width: 860px) {
+      #footer-top {
+        grid-template-columns: 1fr 1fr;
+        gap: 2.5rem;
+      }
+      #footer-brand {
+        grid-column: 1 / -1;
+      }
+      #footer-tagline {
+        max-width: 44ch;
+      }
+    }
+    @media (max-width: 560px) {
+      #footer {
+        padding: 3rem 1.25rem 1.75rem;
+      }
+      #footer-top {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+      }
+      #footer-brand {
+        grid-column: auto;
+      }
+      #footer-bottom {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.75rem;
+      }
+    }
+  </style>
+
+  <div id="footer-inner">
+    <div id="footer-top">
+      <div id="footer-brand">
+        <a href="/" id="footer-brand-logo">MOTM<span class="accent">.</span>tech</a>
+        <p id="footer-tagline">Connecting global talent and commercial capability across emerging and frontier markets.</p>
+        <div id="footer-contact-items">
+          <div class="footer-contact-line">
+            <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+              <rect x="1.5" y="3.5" width="13" height="9" rx="1.5"/>
+              <polyline points="1.5,4 8,9 14.5,4"/>
+            </svg>
+            <a href="mailto:hello@motm.tech">hello@motm.tech</a>
+          </div>
+        </div>
+      </div>
+
+      <div>
+        <p class="footer-col-heading">Explore</p>
+        <ul class="footer-nav-list">
+          <li><a href="/">Home</a></li>
+          <li><a href="/services">Services</a></li>
+          <li><a href="/who-we-serve">Who We Serve</a></li>
+          <li><a href="/approach">Approach</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <p class="footer-col-heading">Company</p>
+        <ul class="footer-nav-list">
+          <li><a href="/regions">Regions</a></li>
+          <li><a href="/insights">Insights</a></li>
+          <li><a href="/contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div id="footer-bottom">
+      <p id="footer-copy">
+        <span id="footer-accent-bar" aria-hidden="true"></span>
+        &copy; <span id="footer-year"></span> MOTM.tech. All rights reserved.
+      </p>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      var yearEl = document.getElementById('footer-year');
+      if (yearEl) yearEl.textContent = new Date().getFullYear();
+    })();
+  </script>
+</footer>
+</body>
+</html>
